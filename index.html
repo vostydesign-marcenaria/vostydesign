@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="meta-title">VOSTY DESIGN | Remodelações, Marcenaria &amp; Móveis Sob Medida — Portugal Inteiro &amp; Europa</title>
-    <meta id="meta-desc" name="description" content="Remodelações, carpintaria, marcenaria, móveis sob medida, cozinhas, roupeiros, casas de banho, remodelação de apartamentos e divisões, piso flutuante, tetos em pladur, pintura e cerâmica em Portugal inteiro e em toda a Europa.">
-    <meta name="keywords" content="marcenaria, carpintaria, móveis sob medida, móveis planejados, roupeiro sob medida, cozinha sob medida, remodelação de casa de banho, remodelação de cozinha, remodelação de apartamento, remodelação de divisão, piso flutuante, chão flutuante, teto em pladur, pintura, cerâmica, obras, Portugal inteiro, Europa, vostydesign@gmail.com, @vostydesign_remodelacoes, carpintería a medida, reformas integrales, menuiserie sur mesure, rénovation, bespoke joinery, home renovation, falegnameria su misura, ristrutturazione">
+    <title id="meta-title">VOSTY DESIGN | Marcenaria e Remodelação — Portugal e Europa</title>
+    <meta id="meta-desc" name="description" content="Marcenaria e remodelação, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, tetos em pladur, pintura e cerâmica em Portugal e Europa.">
+    <meta name="keywords" content="marcenaria, remodelação, móveis sob medida, roupeiro sob medida, cozinha sob medida, remodelação de casa de banho, remodelação de cozinha, remodelação de apartamento, remodelação de divisão, piso flutuante, chão flutuante, teto em pladur, pintura, cerâmica, Portugal e Europa, vostydesign@gmail.com, @vostydesign_remodelacoes">
     <meta name="robots" content="index, follow">
 
     <link rel="alternate" hreflang="pt-PT" href="https://vostydesign.com/">
@@ -24,8 +24,8 @@
       "email": "vostydesign@gmail.com",
       "telephone": "+351923189914",
       "sameAs": ["https://instagram.com/vostydesign_remodelacoes"],
-      "areaServed": ["Portugal", "Espanha", "França", "Reino Unido", "Itália", "Europa"],
-      "description": "Marcenaria, carpintaria, móveis sob medida, cozinhas, obras e remodelações em Portugal inteiro e em toda a Europa."
+      "areaServed": ["Portugal", "Europa"],
+      "description": "VOSTY DESIGN — Marcenaria e remodelação em Portugal e Europa."
     }
     </script>
 
@@ -43,13 +43,15 @@
                     },
                     colors: {
                         vosty: {
-                            dark: '#121210',
-                            charcoal: '#1C1B18',
-                            gold: '#B89352',
-                            goldlight: '#D8B77E',
-                            cream: '#F8F6F2',
-                            stone: '#E6E0D5',
-                            muted: '#66625B'
+                            dark: '#141518',
+                            charcoal: '#1E2025',
+                            gold: '#C8A45D',
+                            goldlight: '#E8CC92',
+                            goldsoft: '#FBF6EA',
+                            light: '#FFFFFF',
+                            surface: '#F7F8FA',
+                            line: '#E5E7EB',
+                            muted: '#5F636B'
                         }
                     }
                 }
@@ -57,11 +59,11 @@
         }
     </script>
     <style>
-        /* Grelha e cotas técnicas arquitetónicas */
         .cad-grid {
+            background-color: #FFFFFF;
             background-image:
-                linear-gradient(to right, rgba(18, 18, 16, 0.045) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(18, 18, 16, 0.045) 1px, transparent 1px);
+                linear-gradient(to right, rgba(20, 21, 24, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(20, 21, 24, 0.04) 1px, transparent 1px);
             background-size: 64px 64px;
         }
         .cad-frame {
@@ -72,37 +74,36 @@
             content: '';
             position: absolute;
             pointer-events: none;
-            border-color: rgba(184, 147, 82, 0.45);
         }
         .cad-frame::before {
             top: -10px;
             left: -10px;
             width: 36px;
             height: 36px;
-            border-top: 1.5px solid rgba(184, 147, 82, 0.65);
-            border-left: 1.5px solid rgba(184, 147, 82, 0.65);
+            border-top: 1.5px solid #E8CC92;
+            border-left: 1.5px solid #E8CC92;
         }
         .cad-frame::after {
             bottom: -10px;
             right: -10px;
             width: 36px;
             height: 36px;
-            border-bottom: 1.5px solid rgba(184, 147, 82, 0.65);
-            border-right: 1.5px solid rgba(184, 147, 82, 0.65);
+            border-bottom: 1.5px solid #E8CC92;
+            border-right: 1.5px solid #E8CC92;
         }
         .cad-dim-tag {
             font-variant-numeric: tabular-nums;
             letter-spacing: 0.14em;
         }
         .glass-nav {
-            background: rgba(248, 246, 242, 0.9);
+            background: rgba(255, 255, 255, 0.92);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
         }
         .reveal {
             opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+            transform: translateY(18px);
+            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
         }
         .reveal.visible {
             opacity: 1;
@@ -126,7 +127,7 @@
             inset: 0;
             width: 50%;
             overflow: hidden;
-            border-right: 2px solid #D8B77E;
+            border-right: 2px solid #E8CC92;
         }
         .ba-before {
             position: absolute;
@@ -144,34 +145,34 @@
             width: 46px;
             height: 46px;
             border-radius: 9999px;
-            background: #121210;
-            border: 2px solid #D8B77E;
-            color: #D8B77E;
+            background: #141518;
+            border: 2px solid #E8CC92;
+            color: #E8CC92;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: ew-resize;
-            box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.35);
             z-index: 20;
         }
         #lightbox.active {
             display: flex;
         }
         .lang-btn.active-lang {
-            background-color: #B89352;
-            color: #121210;
+            background-color: #E8CC92;
+            color: #141518;
             font-weight: 700;
         }
     </style>
 </head>
-<body class="bg-vosty-cream text-vosty-dark antialiased selection:bg-vosty-gold selection:text-white">
+<body class="bg-white text-vosty-dark antialiased selection:bg-vosty-goldlight selection:text-vosty-dark">
 
     <!-- Top Bar -->
-    <div class="bg-vosty-dark text-vosty-stone/85 text-xs py-2.5 px-4 border-b border-white/10">
+    <div class="bg-vosty-dark text-white/85 text-xs py-2.5 px-4 border-b border-white/10">
         <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3">
             <div class="flex items-center gap-3">
-                <span class="w-2 h-2 rounded-full bg-vosty-gold animate-pulse"></span>
-                <span id="topbar-region" class="font-medium">Portugal Inteiro &amp; Toda a Europa • Sem Limites de Região</span>
+                <span class="w-2 h-2 rounded-full bg-vosty-goldlight"></span>
+                <span id="topbar-region" class="font-medium">Portugal e Europa</span>
             </div>
 
             <div class="flex items-center gap-1 bg-white/10 rounded-full p-0.5" role="group" aria-label="Idioma">
@@ -191,15 +192,15 @@
     </div>
 
     <!-- Navigation -->
-    <header class="sticky top-0 z-40 glass-nav border-b border-vosty-stone">
+    <header class="sticky top-0 z-40 glass-nav border-b border-vosty-line">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-            <a href="#" class="flex items-center gap-3 group shrink-0">
+            <a href="#" class="flex items-center gap-3.5 group shrink-0">
                 <div class="w-10 h-10 border border-vosty-gold flex items-center justify-center rotate-45 group-hover:rotate-90 transition-transform duration-500">
-                    <div class="w-6 h-6 border border-vosty-dark/70"></div>
+                    <div class="w-6 h-6 border border-vosty-dark/60"></div>
                 </div>
-                <div class="pl-1">
-                    <span class="block text-xl font-semibold tracking-[0.22em] text-vosty-dark leading-none">VOSTY</span>
-                    <span class="block text-[10px] tracking-[0.18em] text-vosty-muted uppercase mt-1">Design • Portugal &amp; Europa</span>
+                <div class="pl-0.5">
+                    <span class="block text-xl font-semibold tracking-[0.16em] text-vosty-dark leading-none">VOSTY DESIGN</span>
+                    <span id="brand-sub" class="block text-[10px] tracking-[0.14em] text-vosty-muted uppercase mt-1">Marcenaria e remodelação</span>
                 </div>
             </a>
 
@@ -214,20 +215,19 @@
 
             <div class="flex items-center gap-2.5 shrink-0">
                 <a href="#simulador" data-i18n="cta_simulate"
-                   class="bg-vosty-gold hover:bg-vosty-dark text-white text-xs font-semibold uppercase tracking-widest px-4 sm:px-5 py-3 rounded-sm transition-all duration-300 shadow-md">
+                   class="bg-vosty-goldlight hover:bg-vosty-gold text-vosty-dark text-xs font-bold uppercase tracking-widest px-4 sm:px-5 py-3 rounded-sm transition-all duration-300 shadow-xs">
                     Simular Orçamento
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section com cotas e linhas técnicas -->
-    <section class="relative overflow-hidden border-b border-vosty-stone cad-grid">
-        <!-- Linha de cota superior decorativa -->
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-vosty-line cad-grid">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
-            <div class="flex items-center justify-between text-[10px] cad-dim-tag text-vosty-muted/80 border-b border-dashed border-vosty-dark/20 pb-2">
+            <div class="flex items-center justify-between text-[10px] cad-dim-tag text-vosty-muted border-b border-dashed border-vosty-line pb-2">
                 <span>|← 00.00 m</span>
-                <span class="hidden sm:inline text-vosty-gold font-semibold">ESC. 1:50 • PROJETO &amp; EXECUÇÃO SOB MEDIDA</span>
+                <span class="hidden sm:inline text-vosty-dark/70 font-semibold">ESC. 1:50 • PROJETO &amp; EXECUÇÃO SOB MEDIDA</span>
                 <span>PT • EU →|</span>
             </div>
         </div>
@@ -235,9 +235,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
             <div class="grid lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-6 space-y-7">
-                    <div id="hero-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white/90 border border-vosty-stone text-vosty-dark text-xs font-semibold tracking-widest uppercase rounded-sm shadow-2xs">
+                    <div id="hero-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-vosty-goldsoft border border-vosty-goldlight text-vosty-dark text-xs font-semibold tracking-widest uppercase rounded-sm">
                         <span class="w-1.5 h-1.5 rounded-full bg-vosty-gold"></span>
-                        Portugal Inteiro &amp; Toda a Europa
+                        Portugal e Europa
                     </div>
 
                     <h1 id="hero-title" class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold text-vosty-dark leading-[1.03]">
@@ -246,12 +246,12 @@
                     </h1>
 
                     <p id="hero-desc" class="text-base sm:text-lg text-vosty-muted leading-relaxed max-w-xl">
-                        Marcenaria, carpintaria, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, chão, tetos em pladur, pintura e cerâmica em Portugal inteiro e em toda a Europa.
+                        Marcenaria e remodelação, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, chão, tetos em pladur, pintura e cerâmica em Portugal e Europa.
                     </p>
 
                     <div class="flex flex-wrap gap-3.5 pt-2">
                         <a href="#simulador" data-i18n="hero_btn_sim"
-                           class="bg-vosty-gold hover:bg-vosty-dark text-white text-xs font-semibold uppercase tracking-widest px-7 py-4 rounded-sm transition-all duration-300 inline-flex items-center gap-2 shadow-lg">
+                           class="bg-vosty-goldlight hover:bg-vosty-gold text-vosty-dark text-xs font-bold uppercase tracking-widest px-7 py-4 rounded-sm transition-all duration-300 inline-flex items-center gap-2 shadow-xs">
                             Abrir Simulador <span>↓</span>
                         </a>
                         <a href="https://wa.me/351923189914?text=Ol%C3%A1%20VOSTY%20DESIGN!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" data-i18n="hero_btn_wa"
@@ -259,12 +259,12 @@
                             WhatsApp Direto
                         </a>
                         <a href="#portfolio" data-i18n="hero_btn_work"
-                           class="bg-white/80 border border-vosty-dark/25 hover:border-vosty-dark text-vosty-dark text-xs font-semibold uppercase tracking-widest px-6 py-4 rounded-sm transition-all duration-300">
+                           class="bg-white border border-vosty-line hover:border-vosty-dark text-vosty-dark text-xs font-semibold uppercase tracking-widest px-6 py-4 rounded-sm transition-all duration-300">
                             Ver Obras Reais
                         </a>
                     </div>
 
-                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-vosty-stone">
+                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-vosty-line">
                         <div>
                             <p class="font-serif text-3xl font-bold text-vosty-dark">100%</p>
                             <p data-i18n="stat_1" class="text-xs text-vosty-muted mt-1">Sob medida</p>
@@ -274,29 +274,29 @@
                             <p data-i18n="stat_2" class="text-xs text-vosty-muted mt-1">Do traço à obra</p>
                         </div>
                         <div>
-                            <p class="font-serif text-3xl font-bold text-vosty-dark">PT + EU</p>
-                            <p data-i18n="stat_3" class="text-xs text-vosty-muted mt-1">Sem limites de zona</p>
+                            <p class="font-serif text-3xl font-bold text-vosty-dark">PT • EU</p>
+                            <p data-i18n="stat_3" class="text-xs text-vosty-muted mt-1">Portugal e Europa</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="lg:col-span-6">
-                    <div class="cad-frame relative bg-vosty-charcoal p-3 sm:p-4 shadow-2xl rounded-sm">
-                        <div class="flex items-center justify-between text-[10px] cad-dim-tag text-vosty-goldlight/90 pb-2 px-1">
+                    <div class="cad-frame relative bg-vosty-charcoal p-3 sm:p-4 shadow-xl rounded-sm">
+                        <div class="flex items-center justify-between text-[10px] cad-dim-tag text-vosty-goldlight pb-2 px-1">
                             <span>COTA A — 3.80 m</span>
                             <span>COTA B — 2.65 m</span>
                         </div>
                         <div class="aspect-[4/3] overflow-hidden relative">
-                            <img src="01.png" alt="Remodelação e marcenaria sob medida VOSTY DESIGN"
+                            <img src="01.png" alt="VOSTY DESIGN — Marcenaria e remodelação"
                                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 cursor-pointer"
-                                 onclick="openLightbox('01.png', 'VOSTY DESIGN — Projeto & Execução Sob Medida')">
+                                 onclick="openLightbox('01.png', 'VOSTY DESIGN — Marcenaria e Remodelação')">
                         </div>
                         <div class="bg-vosty-dark text-white px-5 py-4 flex items-center justify-between mt-3">
                             <div>
-                                <p class="text-[11px] uppercase tracking-widest text-vosty-goldlight">VOSTY DESIGN • Portugal Inteiro &amp; Europa</p>
-                                <p class="text-sm font-medium mt-0.5">Marcenaria, Carpintaria, Cozinhas &amp; Remodelações</p>
+                                <p class="text-[11px] uppercase tracking-widest text-vosty-goldlight">VOSTY DESIGN • Portugal e Europa</p>
+                                <p class="text-sm font-medium mt-0.5">Marcenaria e remodelação sob medida</p>
                             </div>
-                            <button onclick="openLightbox('01.png', 'VOSTY DESIGN — Projeto & Execução Sob Medida')"
+                            <button onclick="openLightbox('01.png', 'VOSTY DESIGN — Marcenaria e Remodelação')"
                                     class="text-xs uppercase tracking-wider text-vosty-goldlight hover:underline">
                                 Ampliar
                             </button>
@@ -308,47 +308,47 @@
     </section>
 
     <!-- Especialidades -->
-    <section id="especialidades" class="py-20 bg-white border-b border-vosty-stone cad-grid reveal">
+    <section id="especialidades" class="py-20 bg-vosty-surface border-b border-vosty-line reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-wrap items-baseline justify-between gap-4 mb-14">
                 <div class="max-w-3xl">
-                    <p id="serv-kicker" class="text-xs font-semibold uppercase tracking-[0.2em] text-vosty-gold">Marcenaria, Carpintaria &amp; Obras</p>
+                    <p id="serv-kicker" class="text-xs font-semibold uppercase tracking-[0.2em] text-vosty-gold">Marcenaria e remodelação</p>
                     <h2 id="serv-title" class="font-serif text-4xl sm:text-5xl font-semibold text-vosty-dark mt-2">
-                        Soluções completas em Portugal e na Europa
+                        Soluções completas em Portugal e Europa
                     </h2>
                 </div>
-                <span class="text-[11px] cad-dim-tag text-vosty-muted border border-vosty-stone px-3 py-1 bg-vosty-cream rounded-sm">
-                    REF. VD-2026 • TODOS OS AMBIENTES
+                <span class="text-[11px] cad-dim-tag text-vosty-muted border border-vosty-line px-3 py-1 bg-white rounded-sm">
+                    REF. VD-2026 • PORTUGAL E EUROPA
                 </span>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-                <div class="p-8 bg-vosty-cream/95 border border-vosty-stone hover:border-vosty-gold hover:-translate-y-1 transition duration-300 rounded-sm">
+                <div class="p-8 bg-white border border-vosty-line hover:border-vosty-goldlight hover:-translate-y-1 transition duration-300 rounded-sm shadow-2xs">
                     <div class="flex items-center justify-between text-[11px] cad-dim-tag text-vosty-muted">
                         <span class="text-vosty-gold font-serif text-2xl font-bold">01</span>
-                        <span>[ DIM. SOB MEDIDA ]</span>
+                        <span class="bg-vosty-goldsoft text-vosty-dark px-2 py-0.5 rounded-xs">[ SOB MEDIDA ]</span>
                     </div>
                     <h3 id="s1-title" class="font-serif text-2xl font-semibold mt-3">Marcenaria, Móveis &amp; Cozinhas</h3>
                     <p id="s1-desc" class="text-sm text-vosty-muted mt-3 leading-relaxed">
-                        Marcenaria, carpintaria, móveis sob medida, roupeiros sob medida, cozinhas sob medida e closets com precisão e iluminação LED.
+                        Marcenaria e remodelação, móveis sob medida, roupeiros sob medida, cozinhas sob medida e closets com iluminação LED.
                     </p>
                 </div>
 
-                <div class="p-8 bg-vosty-cream/95 border border-vosty-stone hover:border-vosty-gold hover:-translate-y-1 transition duration-300 rounded-sm">
+                <div class="p-8 bg-white border border-vosty-line hover:border-vosty-goldlight hover:-translate-y-1 transition duration-300 rounded-sm shadow-2xs">
                     <div class="flex items-center justify-between text-[11px] cad-dim-tag text-vosty-muted">
                         <span class="text-vosty-gold font-serif text-2xl font-bold">02</span>
-                        <span>[ WC &amp; COZINHA ]</span>
+                        <span class="bg-vosty-goldsoft text-vosty-dark px-2 py-0.5 rounded-xs">[ WC &amp; COZINHA ]</span>
                     </div>
                     <h3 id="s2-title" class="font-serif text-2xl font-semibold mt-3">Remodelação de Casa de Banho &amp; Cozinha</h3>
                     <p id="s2-desc" class="text-sm text-vosty-muted mt-3 leading-relaxed">
-                        Remodelação de casa de banho e remodelação de cozinha completas: canalizações, cerâmica, bases de duche e mobiliário à medida.
+                        Remodelação de casa de banho e remodelação de cozinha completas: canalizações, cerâmica, bases de duche e móveis suspensos.
                     </p>
                 </div>
 
-                <div class="p-8 bg-vosty-cream/95 border border-vosty-stone hover:border-vosty-gold hover:-translate-y-1 transition duration-300 rounded-sm">
+                <div class="p-8 bg-white border border-vosty-line hover:border-vosty-goldlight hover:-translate-y-1 transition duration-300 rounded-sm shadow-2xs">
                     <div class="flex items-center justify-between text-[11px] cad-dim-tag text-vosty-muted">
                         <span class="text-vosty-gold font-serif text-2xl font-bold">03</span>
-                        <span>[ APARTAMENTO &amp; DIVISÃO ]</span>
+                        <span class="bg-vosty-goldsoft text-vosty-dark px-2 py-0.5 rounded-xs">[ APARTAMENTO &amp; DIVISÃO ]</span>
                     </div>
                     <h3 id="s3-title" class="font-serif text-2xl font-semibold mt-3">Remodelação de Apartamento &amp; Divisões</h3>
                     <p id="s3-desc" class="text-sm text-vosty-muted mt-3 leading-relaxed">
@@ -356,36 +356,36 @@
                     </p>
                 </div>
 
-                <div class="p-8 bg-vosty-cream/95 border border-vosty-stone hover:border-vosty-gold hover:-translate-y-1 transition duration-300 rounded-sm">
+                <div class="p-8 bg-white border border-vosty-line hover:border-vosty-goldlight hover:-translate-y-1 transition duration-300 rounded-sm shadow-2xs">
                     <div class="flex items-center justify-between text-[11px] cad-dim-tag text-vosty-muted">
                         <span class="text-vosty-gold font-serif text-2xl font-bold">04</span>
-                        <span>[ PAVIMENTOS &amp; CERÂMICA ]</span>
+                        <span class="bg-vosty-goldsoft text-vosty-dark px-2 py-0.5 rounded-xs">[ PAVIMENTOS &amp; CERÂMICA ]</span>
                     </div>
                     <h3 id="s4-title" class="font-serif text-2xl font-semibold mt-3">Piso Flutuante, Chão &amp; Cerâmica</h3>
                     <p id="s4-desc" class="text-sm text-vosty-muted mt-3 leading-relaxed">
-                        Piso flutuante, chão flutuante, pavimentos em madeira/vinil e revestimentos cerâmicos com nivelamento rigoroso.
+                        Piso flutuante, chão flutuante, pavimentos e revestimentos cerâmicos com nivelamento preciso.
                     </p>
                 </div>
 
-                <div class="p-8 bg-vosty-cream/95 border border-vosty-stone hover:border-vosty-gold hover:-translate-y-1 transition duration-300 rounded-sm">
+                <div class="p-8 bg-white border border-vosty-line hover:border-vosty-goldlight hover:-translate-y-1 transition duration-300 rounded-sm shadow-2xs">
                     <div class="flex items-center justify-between text-[11px] cad-dim-tag text-vosty-muted">
                         <span class="text-vosty-gold font-serif text-2xl font-bold">05</span>
-                        <span>[ PLADUR &amp; PINTURA ]</span>
+                        <span class="bg-vosty-goldsoft text-vosty-dark px-2 py-0.5 rounded-xs">[ PLADUR &amp; PINTURA ]</span>
                     </div>
                     <h3 id="s5-title" class="font-serif text-2xl font-semibold mt-3">Tetos em Pladur, Pintura &amp; Painéis</h3>
                     <p id="s5-desc" class="text-sm text-vosty-muted mt-3 leading-relaxed">
-                        Tetos em pladur, iluminação LED, pintura interior, painéis de TV ripados, garrafeiras e estantes feitas à medida.
+                        Tetos em pladur, iluminação LED, pintura interior, painéis de TV ripados, garrafeiras e estantes sob medida.
                     </p>
                 </div>
 
-                <div class="p-8 bg-vosty-cream/95 border border-vosty-stone hover:border-vosty-gold hover:-translate-y-1 transition duration-300 rounded-sm">
+                <div class="p-8 bg-white border border-vosty-line hover:border-vosty-goldlight hover:-translate-y-1 transition duration-300 rounded-sm shadow-2xs">
                     <div class="flex items-center justify-between text-[11px] cad-dim-tag text-vosty-muted">
                         <span class="text-vosty-gold font-serif text-2xl font-bold">06</span>
-                        <span>[ PORTUGAL &amp; EUROPA ]</span>
+                        <span class="bg-vosty-goldsoft text-vosty-dark px-2 py-0.5 rounded-xs">[ PORTUGAL E EUROPA ]</span>
                     </div>
                     <h3 id="s6-title" class="font-serif text-2xl font-semibold mt-3">Espaços Comerciais &amp; Europa</h3>
                     <p id="s6-desc" class="text-sm text-vosty-muted mt-3 leading-relaxed">
-                        Projetos residenciais e comerciais para todo o Portugal e países da Europa, com orçamento rápido e acompanhamento direto.
+                        Projetos residenciais e comerciais para Portugal e Europa, com simulação rápida e contacto direto.
                     </p>
                 </div>
             </div>
@@ -393,7 +393,7 @@
     </section>
 
     <!-- Simulador Integrado -->
-    <section id="simulador" class="py-20 bg-vosty-stone/50 border-b border-vosty-stone reveal">
+    <section id="simulador" class="py-20 bg-white border-b border-vosty-line reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
                 <div>
@@ -407,13 +407,13 @@
                 </div>
                 <div class="flex flex-wrap gap-3 shrink-0">
                     <a href="https://vostydesign-marcenaria.github.io/vosty-orcamentos/orcamentos.html" target="_blank" rel="noopener noreferrer"
-                       class="bg-vosty-dark hover:bg-vosty-gold text-white text-xs font-semibold uppercase tracking-widest px-5 py-3.5 rounded-sm transition">
+                       class="bg-vosty-goldlight hover:bg-vosty-gold text-vosty-dark text-xs font-bold uppercase tracking-widest px-5 py-3.5 rounded-sm transition">
                         Abrir em Ecrã Inteiro ↗
                     </a>
                 </div>
             </div>
 
-            <div class="bg-white border border-vosty-stone shadow-xl rounded-sm overflow-hidden">
+            <div class="bg-vosty-surface border border-vosty-line shadow-lg rounded-sm overflow-hidden">
                 <iframe
                     src="https://vostydesign-marcenaria.github.io/vosty-orcamentos/orcamentos.html"
                     title="Simulador de Orçamentos VOSTY DESIGN"
@@ -447,7 +447,7 @@
                             <img src="69...png" alt="Antes — Cozinha antiga" class="ba-before">
                         </div>
                         <span class="absolute top-4 left-4 z-10 bg-black/75 text-white text-[11px] font-semibold uppercase tracking-widest px-3 py-1">Antes</span>
-                        <span class="absolute top-4 right-4 z-10 bg-vosty-gold text-white text-[11px] font-semibold uppercase tracking-widest px-3 py-1">Depois</span>
+                        <span class="absolute top-4 right-4 z-10 bg-vosty-goldlight text-vosty-dark text-[11px] font-bold uppercase tracking-widest px-3 py-1">Depois</span>
                         <div class="ba-handle" aria-label="Arrastar comparação">↔</div>
                     </div>
                     <div class="pt-1">
@@ -463,7 +463,7 @@
                             <img src="59.jpeg" alt="Antes — Casa de banho antiga" class="ba-before">
                         </div>
                         <span class="absolute top-4 left-4 z-10 bg-black/75 text-white text-[11px] font-semibold uppercase tracking-widest px-3 py-1">Antes</span>
-                        <span class="absolute top-4 right-4 z-10 bg-vosty-gold text-white text-[11px] font-semibold uppercase tracking-widest px-3 py-1">Depois</span>
+                        <span class="absolute top-4 right-4 z-10 bg-vosty-goldlight text-vosty-dark text-[11px] font-bold uppercase tracking-widest px-3 py-1">Depois</span>
                         <div class="ba-handle" aria-label="Arrastar comparação">↔</div>
                     </div>
                     <div class="pt-1">
@@ -476,7 +476,7 @@
     </section>
 
     <!-- Portfólio Completo -->
-    <section id="portfolio" class="py-20 bg-vosty-cream border-b border-vosty-stone cad-grid reveal">
+    <section id="portfolio" class="py-20 bg-vosty-surface border-b border-vosty-line reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <p class="text-xs font-semibold uppercase tracking-[0.2em] text-vosty-gold">Portfólio VOSTY DESIGN</p>
@@ -492,322 +492,322 @@
                 <button data-filter="all" class="filter-btn active bg-vosty-dark text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
                     Todas as Obras (56)
                 </button>
-                <button data-filter="cozinhas" class="filter-btn bg-white hover:bg-vosty-stone text-vosty-dark border border-vosty-stone text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
+                <button data-filter="cozinhas" class="filter-btn bg-white hover:bg-vosty-goldsoft text-vosty-dark border border-vosty-line text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
                     Cozinhas &amp; Sala
                 </button>
-                <button data-filter="paineis" class="filter-btn bg-white hover:bg-vosty-stone text-vosty-dark border border-vosty-stone text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
+                <button data-filter="paineis" class="filter-btn bg-white hover:bg-vosty-goldsoft text-vosty-dark border border-vosty-line text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
                     Painéis de TV &amp; Garrafeiras
                 </button>
-                <button data-filter="wc" class="filter-btn bg-white hover:bg-vosty-stone text-vosty-dark border border-vosty-stone text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
+                <button data-filter="wc" class="filter-btn bg-white hover:bg-vosty-goldsoft text-vosty-dark border border-vosty-line text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
                     Casas de Banho
                 </button>
-                <button data-filter="roupeiros" class="filter-btn bg-white hover:bg-vosty-stone text-vosty-dark border border-vosty-stone text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
+                <button data-filter="roupeiros" class="filter-btn bg-white hover:bg-vosty-goldsoft text-vosty-dark border border-vosty-line text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
                     Roupeiros &amp; Remodelação
                 </button>
-                <button data-filter="comercial" class="filter-btn bg-white hover:bg-vosty-stone text-vosty-dark border border-vosty-stone text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
+                <button data-filter="comercial" class="filter-btn bg-white hover:bg-vosty-goldsoft text-vosty-dark border border-vosty-line text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-sm transition">
                     Comercial &amp; Escritórios
                 </button>
             </div>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
                 <!-- 1. COZINHAS & SALA -->
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('02.png', 'Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('02.png', 'Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="02.png" alt="Cozinha remodelada com garrafeira" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Cozinha Antracite &amp; Garrafeira</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('5.png', 'Sala de Jantar com Divisória Ripada em Madeira e Sala de Estar')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('5.png', 'Sala de Jantar com Divisória Ripada em Madeira e Sala de Estar')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="5.png" alt="Sala de jantar e divisória ripada" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Sala de Jantar &amp; Divisória Ripada</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('6.png', 'Cozinha Antracite — Bancada Branca & Revestimento Hexagonal')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('6.png', 'Cozinha Antracite — Bancada Branca & Revestimento Hexagonal')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="6.png" alt="Cozinha moderna bancada branca" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Bancada &amp; Revestimento Cerâmico</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('7.png', 'Cozinha Sob Medida com Iluminação Linear LED no Teto')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('7.png', 'Cozinha Sob Medida com Iluminação Linear LED no Teto')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="7.png" alt="Cozinha sob medida iluminação LED" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Armários Superiores &amp; Teto LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('8.png', 'Copa Integrada com Painel Ripado Escuro e Aparador Suspenso')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('8.png', 'Copa Integrada com Painel Ripado Escuro e Aparador Suspenso')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="8.png" alt="Copa com ripado escuro" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Copa Integrada &amp; Ripado Antracite</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('9.png', 'Detalhe do Painel Ripado Antracite e Iluminação LED Escultural')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('9.png', 'Detalhe do Painel Ripado Antracite e Iluminação LED Escultural')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="9.png" alt="Detalhe painel ripado antracite" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Acabamento Ripado &amp; LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('10.png', 'Vista Lateral da Zona de Refeições com Ripado e Espelhos Fumê')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('10.png', 'Vista Lateral da Zona de Refeições com Ripado e Espelhos Fumê')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="10.png" alt="Zona de refeições ripado" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Zona de Refeições &amp; Espelhos</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('11.png', 'Coluna de Eletrodomésticos Encastrados & Despenseiro Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('11.png', 'Coluna de Eletrodomésticos Encastrados & Despenseiro Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="11.png" alt="Coluna de eletrodomésticos sob medida" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Torre de Fornos &amp; Despenseiro</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('12.png', 'Armários Altos e Vitrines com Espelho Fumê Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('12.png', 'Armários Altos e Vitrines com Espelho Fumê Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="12.png" alt="Vitrines espelho fumê cozinha" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Despenseiros Altos &amp; Vitrine</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('61.png', 'Cozinha Azul-Marinho & Branca com Ferragens e Torneira Dourada')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('61.png', 'Cozinha Azul-Marinho & Branca com Ferragens e Torneira Dourada')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="61.png" alt="Cozinha azul marinho e branca" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Cozinha Azul-Marinho &amp; Dourado</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('62.png', 'Bancada em Efeito Mármore Calacatta, Placa de Indução e Forno Encastrado')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('62.png', 'Bancada em Efeito Mármore Calacatta, Placa de Indução e Forno Encastrado')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="62.png" alt="Cozinha bancada mármore Calacatta" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Bancada Calacatta &amp; Indução</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('63.png', 'Zona de Confeção com Armários Superiores Brancos e Puxadores Dourados')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('63.png', 'Zona de Confeção com Armários Superiores Brancos e Puxadores Dourados')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="63.png" alt="Armários brancos puxadores dourados" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Armários Lacados &amp; Cerâmica</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('64.png', 'Lava-loiça Duplo e Torneira Misturadora Dourada com Iluminação LED')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('64.png', 'Lava-loiça Duplo e Torneira Misturadora Dourada com Iluminação LED')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="64.png" alt="Torneira dourada e lava-loiça" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Torneira Dourada &amp; LED Embutido</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('65.png', 'Coluna de Micro-ondas e Frigorífico Americano em Lacado Azul Mate')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('65.png', 'Coluna de Micro-ondas e Frigorífico Americano em Lacado Azul Mate')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="65.png" alt="Coluna lacada azul mate" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Coluna Encastrada Azul Mate</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('66.png', 'Zona de Apoio e Refeições Rápidas com Ripado de Madeira e Estante Azul')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('66.png', 'Zona de Apoio e Refeições Rápidas com Ripado de Madeira e Estante Azul')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="66.png" alt="Bancada de apoio com ripado de madeira" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Bancada de Apoio &amp; Ripado</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('67.png', 'Vista Geral da Cozinha Remodelada Chave na Mão com Pavimento Mármore')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('67.png', 'Vista Geral da Cozinha Remodelada Chave na Mão com Pavimento Mármore')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="67.png" alt="Vista geral cozinha remodelada" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Cozinha Integral &amp; Pavimento</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('68.png', 'Perspetiva Inversa da Cozinha Remodelada e Carpintaria Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('68.png', 'Perspetiva Inversa da Cozinha Remodelada e Carpintaria Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="68.png" alt="Perspetiva cozinha azul e ripado" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Integração Cozinha &amp; Ripado</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('69...png', 'Estado Original (Antes) — Cozinha Antes da Remodelação Integral')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('69...png', 'Estado Original (Antes) — Cozinha Antes da Remodelação Integral')">
                     <div class="aspect-[4/3] overflow-hidden relative"><img src="69...png" alt="Antes da remodelação cozinha" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><span class="absolute top-3 left-3 bg-black/75 text-white text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1">Antes</span></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Antes da Remodelação — Vista Geral</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('69..png', 'Estado Original (Antes) — Armários Antigos Antes da Intervenção')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="cozinhas" onclick="openLightbox('69..png', 'Estado Original (Antes) — Armários Antigos Antes da Intervenção')">
                     <div class="aspect-[4/3] overflow-hidden relative"><img src="69..png" alt="Antes da remodelação bancada antiga" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><span class="absolute top-3 left-3 bg-black/75 text-white text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1">Antes</span></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Cozinhas &amp; Sala</span><h3 class="font-serif text-xl font-semibold mt-0.5">Antes da Remodelação — Bancada Original</h3></div>
                 </div>
 
                 <!-- 2. PAINÉIS DE TV & GARRAFEIRAS -->
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('30.png', 'Painel de Televisão em Madeira com Frisos Pretos, Estantes Espelhadas e LED')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('30.png', 'Painel de Televisão em Madeira com Frisos Pretos, Estantes Espelhadas e LED')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="30.png" alt="Painel de TV madeira e estantes LED" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Painel de TV &amp; Estantes Espelhadas</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('31.png', 'Perspetiva Lateral do Painel de TV e Integração de Climatização')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('31.png', 'Perspetiva Lateral do Painel de TV e Integração de Climatização')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="31.png" alt="Painel de TV vista lateral" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Móvel de Sala Sob Medida</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('100.png', 'Garrafeira e Bar Sob Medida com Iluminação LED Indireta')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('100.png', 'Garrafeira e Bar Sob Medida com Iluminação LED Indireta')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="100.png" alt="Garrafeira e bar sob medida" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Garrafeira &amp; Bar Iluminado</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('102.png', 'Detalhe da Garrafeira com Focos Embutidos e Suportes Flutuantes')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('102.png', 'Detalhe da Garrafeira com Focos Embutidos e Suportes Flutuantes')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="102.png" alt="Detalhe garrafeira iluminada" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Garrafeira &amp; Focos LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('103.png', 'Painel de TV Divisório Branco e Madeira com Estante Iluminada')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('103.png', 'Painel de TV Divisório Branco e Madeira com Estante Iluminada')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="103.png" alt="Painel de TV divisório com estante" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Painel TV &amp; Estante Divisória</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('104.png', 'Detalhe da Estante Divisória em Madeira com Focos Embutidos e Pufes')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('104.png', 'Detalhe da Estante Divisória em Madeira com Focos Embutidos e Pufes')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="104.png" alt="Detalhe estante divisória sala" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Estante Aberta &amp; Módulo de Pufes</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (6).jpeg', 'Painel de TV de Pé-Direito Duplo em Lacado Brilho Bege e Laterais Texturizadas')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (6).jpeg', 'Painel de TV de Pé-Direito Duplo em Lacado Brilho Bege e Laterais Texturizadas')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.36 (6).jpeg" alt="Painel de TV pé-direito duplo" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Painel Pé-Direito Duplo</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.37 (1).jpeg', 'Painel de TV Ripado Efeito Cimento Queimado com Móvel em Madeira e Espelho')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.37 (1).jpeg', 'Painel de TV Ripado Efeito Cimento Queimado com Móvel em Madeira e Espelho')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.37 (1).jpeg" alt="Painel ripado cimento queimado" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Ripado Cimento &amp; Rack Madeira</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.37 (2).jpeg', 'Vista Frontal do Painel de Pé-Direito Duplo e Móvel Baixo Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.37 (2).jpeg', 'Vista Frontal do Painel de Pé-Direito Duplo e Móvel Baixo Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.37 (2).jpeg" alt="Vista frontal painel pé-direito duplo" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Móvel de TV &amp; Revestimento</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.37 (3).jpeg', 'Perspetiva Superior do Painel de TV de Pé-Direito Duplo')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="paineis" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.37 (3).jpeg', 'Perspetiva Superior do Painel de TV de Pé-Direito Duplo')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.37 (3).jpeg" alt="Perspetiva painel pé-direito duplo" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Painéis de TV &amp; Garrafeiras</span><h3 class="font-serif text-xl font-semibold mt-0.5">Acabamento Lacado &amp; Textura</h3></div>
                 </div>
 
                 <!-- 3. CASAS DE BANHO -->
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('50.png', 'Casa de Banho Remodelada — Zona de Banho em Cerâmica Efeito Madeira')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('50.png', 'Casa de Banho Remodelada — Zona de Banho em Cerâmica Efeito Madeira')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="50.png" alt="Casa de banho remodelada madeira e pedra" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Cerâmica Madeira &amp; Resguardo</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('52.png', 'Móvel de Casa de Banho Duplo com Estante Superior Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('52.png', 'Móvel de Casa de Banho Duplo com Estante Superior Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="52.png" alt="Móvel de casa de banho duplo sob medida" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Móvel Lavatório Duplo &amp; Estante</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('53.png', 'Casa de Banho Completa — Louças Sanitárias e Marcenaria Integrada')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('53.png', 'Casa de Banho Completa — Louças Sanitárias e Marcenaria Integrada')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="53.png" alt="Casa de banho completa remodelada" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Remodelação Integral WC</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('54.jpeg', 'Em Obra — Assentamento de Revestimento Cerâmico com Niveladores Laser')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('54.jpeg', 'Em Obra — Assentamento de Revestimento Cerâmico com Niveladores Laser')">
                     <div class="aspect-[4/3] overflow-hidden relative"><img src="54.jpeg" alt="Obra revestimento cerâmico casa de banho" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><span class="absolute top-3 left-3 bg-vosty-dark/80 text-vosty-goldlight text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1">Em Obra</span></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Cerâmica &amp; Nivelamento</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('55.jpeg', 'Em Obra — Impermeabilização e Aplicação de Cerâmica Efeito Madeira')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('55.jpeg', 'Em Obra — Impermeabilização e Aplicação de Cerâmica Efeito Madeira')">
                     <div class="aspect-[4/3] overflow-hidden relative"><img src="55.jpeg" alt="Obra cerâmica efeito madeira WC" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><span class="absolute top-3 left-3 bg-vosty-dark/80 text-vosty-goldlight text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1">Em Obra</span></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Zona de Banho em Obra</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('56.jpeg', 'Em Obra — Acabamentos de Paredes e Vão de Porta')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('56.jpeg', 'Em Obra — Acabamentos de Paredes e Vão de Porta')">
                     <div class="aspect-[4/3] overflow-hidden relative"><img src="56.jpeg" alt="Obra acabamentos WC" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><span class="absolute top-3 left-3 bg-vosty-dark/80 text-vosty-goldlight text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1">Em Obra</span></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Preparação e Colagem Cerâmica</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('58.jpeg', 'Antes — Estado Original da Zona de Duche Antes da Remodelação')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('58.jpeg', 'Antes — Estado Original da Zona de Duche Antes da Remodelação')">
                     <div class="aspect-[4/3] overflow-hidden relative"><img src="58.jpeg" alt="Antes zona de duche antiga" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><span class="absolute top-3 left-3 bg-black/75 text-white text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1">Antes</span></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Antes — Zona de Banho</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('60.jpeg', 'Antes — Banheira e Resguardo Antigo Antes da Intervenção')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('60.jpeg', 'Antes — Banheira e Resguardo Antigo Antes da Intervenção')">
                     <div class="aspect-[4/3] overflow-hidden relative"><img src="60.jpeg" alt="Antes banheira antiga" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><span class="absolute top-3 left-3 bg-black/75 text-white text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1">Antes</span></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Antes — Banheira Original</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.17.jpeg', 'Casa de Banho em Mármore Calacatta com Base de Duche e Nicho LED')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.17.jpeg', 'Casa de Banho em Mármore Calacatta com Base de Duche e Nicho LED')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 10.17.17.jpeg" alt="Casa de banho mármore Calacatta" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">WC Calacatta &amp; Nicho LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.19.jpeg', 'Móvel Suspenso Lacado a Branco com Tampo Escuro e Espelho LED')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.19.jpeg', 'Móvel Suspenso Lacado a Branco com Tampo Escuro e Espelho LED')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 10.17.19.jpeg" alt="Móvel suspenso WC e espelho LED" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Móvel Suspenso &amp; Espelho LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 08.23.16 (1).jpeg', 'Móvel de Lavatório Sob Medida em Acabamento Linho Cinza')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 08.23.16 (1).jpeg', 'Móvel de Lavatório Sob Medida em Acabamento Linho Cinza')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 08.23.16 (1).jpeg" alt="Móvel lavatório acabamento linho" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Móvel Sob Medida Linho</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 08.23.16 (2).jpeg', 'Móvel de Casa de Banho e Coluna Suspensa em Carvalho Natural')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 08.23.16 (2).jpeg', 'Móvel de Casa de Banho e Coluna Suspensa em Carvalho Natural')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 08.23.16 (2).jpeg" alt="Móvel WC em carvalho natural" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">WC Carvalho &amp; Coluna</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 08.23.16.jpeg', 'Perspetiva do Conjunto de Casa de Banho em Carvalho e Tampo Branco')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="wc" onclick="openLightbox('WhatsApp Image 2026-11-21 at 08.23.16.jpeg', 'Perspetiva do Conjunto de Casa de Banho em Carvalho e Tampo Branco')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 08.23.16.jpeg" alt="Perspetiva móvel WC carvalho" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Casas de Banho</span><h3 class="font-serif text-xl font-semibold mt-0.5">Marcenaria WC &amp; Armário</h3></div>
                 </div>
 
                 <!-- 4. ROUPEIROS & REMODELAÇÃO GERAL -->
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.35.jpeg', 'Closet Aberto em Cinza Mate com Varões Metálicos e Gaveteiros Embutidos')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.35.jpeg', 'Closet Aberto em Cinza Mate com Varões Metálicos e Gaveteiros Embutidos')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.35.jpeg" alt="Closet aberto em cinza mate" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Closet Sob Medida Cinza Mate</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36.jpeg', 'Vista Ampla do Closet com Prateleiras, Gavetões e Iluminação Direcionada')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36.jpeg', 'Vista Ampla do Closet com Prateleiras, Gavetões e Iluminação Direcionada')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.36.jpeg" alt="Vista ampla closet sob medida" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Closet em L Sob Medida</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (2).jpeg', 'Roupeiro de Correr com Portas em Vidro/Lacado Claro e Perfis Metálicos')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (2).jpeg', 'Roupeiro de Correr com Portas em Vidro/Lacado Claro e Perfis Metálicos')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.36 (2).jpeg" alt="Roupeiro portas de correr vidro" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Roupeiro Portas de Correr</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (3).jpeg', 'Cómoda Central de Closet com Gavetas Duplas e Puxadores Cristal')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (3).jpeg', 'Cómoda Central de Closet com Gavetas Duplas e Puxadores Cristal')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.36 (3).jpeg" alt="Cómoda sob medida closet" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Cómoda Toucador Sob Medida</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (4).jpeg', 'Portas de Correr Espelhadas com Moldura Dourada e Roupeiro Integrado')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (4).jpeg', 'Portas de Correr Espelhadas com Moldura Dourada e Roupeiro Integrado')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.36 (4).jpeg" alt="Portas espelhadas moldura dourada" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Portas Espelhadas Douradas</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (5).jpeg', 'Corredor de Vestiário / Closet Completo com Sanca Iluminada')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 13.27.36 (5).jpeg', 'Corredor de Vestiário / Closet Completo com Sanca Iluminada')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 13.27.36 (5).jpeg" alt="Corredor de closet completo" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Vestiário Completo &amp; LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.17 (1).jpeg', 'Portas de Interior Lacadas a Branco Mate, Rodapés e Pavimento Flutuante')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.17 (1).jpeg', 'Portas de Interior Lacadas a Branco Mate, Rodapés e Pavimento Flutuante')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 10.17.17 (1).jpeg" alt="Portas interiores lacadas a branco" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Portas Lacadas &amp; Chão Flutuante</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18 (1).jpeg', 'Quarto Remodelado com Roupeiro Embutido de Portas de Correr Lacadas')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18 (1).jpeg', 'Quarto Remodelado com Roupeiro Embutido de Portas de Correr Lacadas')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 10.17.18 (1).jpeg" alt="Roupeiro embutido portas de correr" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Roupeiro Embutido &amp; Piso Flutuante</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18.jpeg', 'Roupeiro Sob Medida até ao Teto e Caixilharia Nova')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18.jpeg', 'Roupeiro Sob Medida até ao Teto e Caixilharia Nova')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 10.17.18.jpeg" alt="Roupeiro sob medida até ao teto" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Quarto &amp; Roupeiro à Medida</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18 (2).jpeg', 'Remodelação Integral de Sala com Tetos Falsos, LED e Pavimento Flutuante')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18 (2).jpeg', 'Remodelação Integral de Sala com Tetos Falsos, LED e Pavimento Flutuante')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 10.17.18 (2).jpeg" alt="Sala remodelada com tetos falsos e LED" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Sala — Pladur, Pintura &amp; Flutuante</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18 (3).jpeg', 'Corredor de Circulação Remodelado com Focos LED e Pavimento Flutuante')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="roupeiros" onclick="openLightbox('WhatsApp Image 2026-11-21 at 10.17.18 (3).jpeg', 'Corredor de Circulação Remodelado com Focos LED e Pavimento Flutuante')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="WhatsApp Image 2026-11-21 at 10.17.18 (3).jpeg" alt="Corredor remodelado com focos LED" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Roupeiros &amp; Remodelação</span><h3 class="font-serif text-xl font-semibold mt-0.5">Corredor &amp; Iluminação LED</h3></div>
                 </div>
 
                 <!-- 5. COMERCIAL & ESCRITÓRIOS -->
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('34.png', 'Escritório Executivo Remodelado — Ripado Retroiluminado e Secretária Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('34.png', 'Escritório Executivo Remodelado — Ripado Retroiluminado e Secretária Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="34.png" alt="Escritório executivo remodelado" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Gabinete Executivo &amp; Ripado</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('35.png', 'Estante Iluminada Sob Medida e Painel Amadeirado para Escritório')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('35.png', 'Estante Iluminada Sob Medida e Painel Amadeirado para Escritório')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="35.png" alt="Estante iluminada sob medida escritório" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Estante Corporativa com LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('36.png', 'Vista Lateral do Gabinete Executivo e Secretária em Pedra Escura')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('36.png', 'Vista Lateral do Gabinete Executivo e Secretária em Pedra Escura')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="36.png" alt="Gabinete executivo secretária pedra" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Secretária em Pedra &amp; LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('40.png', 'Receção Corporativa — Balcão em Mármore Preto Retroiluminado')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('40.png', 'Receção Corporativa — Balcão em Mármore Preto Retroiluminado')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="40.png" alt="Receção corporativa remodelada" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Receção &amp; Balcão LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('41.png', 'Sala de Espera Corporativa com Estante Metálica/Madeira')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('41.png', 'Sala de Espera Corporativa com Estante Metálica/Madeira')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="41.png" alt="Sala de espera corporativa" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Zona de Espera &amp; Estante</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('42.png', 'Detalhe da Estante Sob Medida e Poltronas de Atendimento')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('42.png', 'Detalhe da Estante Sob Medida e Poltronas de Atendimento')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="42.png" alt="Detalhe estante comercial" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Estante em Ferro &amp; Madeira</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('43.png', 'Balcão de Receção em Mármore Preto com Iluminação na Base')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('43.png', 'Balcão de Receção em Mármore Preto com Iluminação na Base')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="43.png" alt="Balcão de receção retroiluminado" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Balcão Escultural &amp; Porta</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('44.png', 'Perspetiva Angular da Receção com Espelho e Frisos Arquitetónicos')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('44.png', 'Perspetiva Angular da Receção com Espelho e Frisos Arquitetónicos')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="44.png" alt="Perspetiva receção corporativa" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Revestimento &amp; Espelho</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('45.png', 'Vista Geral da Receção, Sancas Iluminadas e Zona de Espera')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('45.png', 'Vista Geral da Receção, Sancas Iluminadas e Zona de Espera')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="45.png" alt="Vista geral espaço corporativo" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Remodelação de Escritório</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('46.png', 'Sala de Espera Corporativa com Aparador Sob Medida e Porta Integrada')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('46.png', 'Sala de Espera Corporativa com Aparador Sob Medida e Porta Integrada')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="46.png" alt="Aparador sob medida escritório" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Aparador Sob Medida</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('70.png', 'THAY Beauty Boutique — Remodelação Comercial Chave na Mão')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('70.png', 'THAY Beauty Boutique — Remodelação Comercial Chave na Mão')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="70.png" alt="Clínica de estética remodelada chave na mão" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Espaço Comercial Chave na Mão</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('71.png', 'Perspetiva Geral do Estúdio de Estética com Cadeiras e Bancadas Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('71.png', 'Perspetiva Geral do Estúdio de Estética com Cadeiras e Bancadas Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="71.png" alt="Estúdio de estética remodelado" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Área de Atendimento &amp; Luz</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('72.png', 'Bancada Linear de Atendimento Sob Medida e Arcos Retroiluminados')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('72.png', 'Bancada Linear de Atendimento Sob Medida e Arcos Retroiluminados')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="72.png" alt="Bancada comercial sob medida" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Bancada &amp; Arcos LED em Pladur</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('73.png', 'Nichos em Arco Retroiluminados e Balcão de Apoio Sob Medida')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('73.png', 'Nichos em Arco Retroiluminados e Balcão de Apoio Sob Medida')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="73.png" alt="Nichos retroiluminados clínica" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Nichos em Arco LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('74.png', 'Postos de Atendimento com Espelhos Iluminados e Marcenaria Branca/Madeira')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('74.png', 'Postos de Atendimento com Espelhos Iluminados e Marcenaria Branca/Madeira')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="74.png" alt="Postos de atendimento sob medida" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Postos &amp; Espelhos LED</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('75.png', 'Zona Lounge & Coffee Bar com Ripado de Madeira e Garrafeira Integrada')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('75.png', 'Zona Lounge & Coffee Bar com Ripado de Madeira e Garrafeira Integrada')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="75.png" alt="Zona lounge e coffee bar comercial" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Lounge &amp; Coffee Bar</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('76.png', 'Detalhe do Balcão de Serviço e Divisória Ripada em Madeira')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('76.png', 'Detalhe do Balcão de Serviço e Divisória Ripada em Madeira')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="76.png" alt="Detalhe divisória ripada" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Divisória Ripada &amp; Acabamentos</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('77.png', 'Parede de Certificados e Postos de Atendimento ao Fundo')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('77.png', 'Parede de Certificados e Postos de Atendimento ao Fundo')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="77.png" alt="Detalhe decoração clínica estética" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Decoração &amp; Iluminação</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('78.png', 'Vista Longitudinal da Bancada Principal Sob Medida e Poltronas')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('78.png', 'Vista Longitudinal da Bancada Principal Sob Medida e Poltronas')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="78.png" alt="Bancada longitudinal clínica" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Bancada &amp; Pendentes</h3></div>
                 </div>
-                <div class="portfolio-item group bg-white border border-vosty-stone overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('79.png', 'Canto de Espera com Poltronas Douradas e Divisória Ripada em Madeira')">
+                <div class="portfolio-item group bg-white border border-vosty-line overflow-hidden cursor-pointer rounded-sm" data-category="comercial" onclick="openLightbox('79.png', 'Canto de Espera com Poltronas Douradas e Divisória Ripada em Madeira')">
                     <div class="aspect-[4/3] overflow-hidden"><img src="79.png" alt="Canto de espera clínica" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
                     <div class="p-4"><span class="text-[10px] uppercase tracking-widest text-vosty-gold font-semibold">Comercial &amp; Escritórios</span><h3 class="font-serif text-xl font-semibold mt-0.5">Zona de Espera &amp; Ripado</h3></div>
                 </div>
@@ -816,7 +816,7 @@
     </section>
 
     <!-- Obras em Vídeo -->
-    <section id="videos" class="py-20 bg-white border-b border-vosty-stone reveal">
+    <section id="videos" class="py-20 bg-white border-b border-vosty-line reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-2xl mb-12">
                 <p class="text-xs font-semibold uppercase tracking-[0.2em] text-vosty-gold">Bastidores &amp; Execução Real</p>
@@ -829,7 +829,7 @@
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-vosty-cream border border-vosty-stone overflow-hidden flex flex-col rounded-sm">
+                <div class="bg-vosty-surface border border-vosty-line overflow-hidden flex flex-col rounded-sm">
                     <div class="aspect-[9/16] bg-black relative">
                         <video controls playsinline preload="metadata" poster="62.png" class="w-full h-full object-cover">
                             <source src="Antes e depois da remodelação integral da cozinha azul e branca.mp4" type="video/mp4">
@@ -844,7 +844,7 @@
                     </div>
                 </div>
 
-                <div class="bg-vosty-cream border border-vosty-stone overflow-hidden flex flex-col rounded-sm">
+                <div class="bg-vosty-surface border border-vosty-line overflow-hidden flex flex-col rounded-sm">
                     <div class="aspect-[9/16] bg-black relative">
                         <video controls playsinline preload="metadata" poster="01.png" class="w-full h-full object-cover">
                             <source src="Tour completo pela remodelação da cozinha moderna em antracite.mp4" type="video/mp4">
@@ -859,7 +859,7 @@
                     </div>
                 </div>
 
-                <div class="bg-vosty-cream border border-vosty-stone overflow-hidden flex flex-col rounded-sm">
+                <div class="bg-vosty-surface border border-vosty-line overflow-hidden flex flex-col rounded-sm">
                     <div class="aspect-[9/16] bg-black relative">
                         <video controls playsinline preload="metadata" poster="70.png" class="w-full h-full object-cover">
                             <source src="Transformação completa do espaço comercial THAY Beauty Boutique.mp4" type="video/mp4">
@@ -878,7 +878,7 @@
     </section>
 
     <!-- Contactos & E-mail -->
-    <section id="orcamento" class="py-20 bg-vosty-cream cad-grid reveal">
+    <section id="orcamento" class="py-20 bg-vosty-surface cad-grid reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 items-start">
                 <div class="lg:col-span-5 space-y-6">
@@ -887,10 +887,10 @@
                         Pronto para transformar o seu espaço?
                     </h2>
                     <p id="cta-sec-desc" class="text-sm text-vosty-muted leading-relaxed">
-                        Atendemos em todo o território de Portugal e em toda a Europa. Envie mensagem por e-mail, WhatsApp ou Instagram.
+                        Atendemos em Portugal e Europa. Envie mensagem por e-mail, WhatsApp ou Instagram.
                     </p>
 
-                    <div class="space-y-4 pt-4 border-t border-vosty-stone text-sm">
+                    <div class="space-y-4 pt-4 border-t border-vosty-line text-sm">
                         <div>
                             <p class="text-xs uppercase tracking-widest text-vosty-muted">E-mail Oficial</p>
                             <div class="flex flex-wrap items-center gap-3 mt-1">
@@ -898,7 +898,7 @@
                                     vostydesign@gmail.com
                                 </a>
                                 <button type="button" onclick="copyEmail()" id="copy-email-btn"
-                                        class="text-[11px] uppercase tracking-wider bg-white border border-vosty-stone hover:border-vosty-gold px-2.5 py-1 rounded-sm transition">
+                                        class="text-[11px] uppercase tracking-wider bg-vosty-goldsoft border border-vosty-goldlight hover:bg-vosty-goldlight px-2.5 py-1 rounded-sm transition">
                                     Copiar e-mail
                                 </button>
                             </div>
@@ -920,48 +920,47 @@
 
                         <div>
                             <p class="text-xs uppercase tracking-widest text-vosty-muted">Abrangência</p>
-                            <p id="area-text" class="text-base font-medium text-vosty-dark">Portugal inteiro &amp; toda a Europa</p>
+                            <p id="area-text" class="text-base font-medium text-vosty-dark">Portugal e Europa</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="lg:col-span-7 bg-white p-8 sm:p-10 border border-vosty-stone shadow-sm rounded-sm">
+                <div class="lg:col-span-7 bg-white p-8 sm:p-10 border border-vosty-line shadow-xs rounded-sm">
                     <h3 id="form-title" class="font-serif text-2xl font-semibold text-vosty-dark mb-6">Pedir Orçamento via WhatsApp</h3>
                     <form id="quote-form" class="space-y-5">
                         <div class="grid sm:grid-cols-2 gap-5">
                             <div>
                                 <label id="lbl-name" class="block text-xs font-semibold uppercase tracking-wider text-vosty-dark mb-2">O seu Nome *</label>
                                 <input type="text" id="client-name" required placeholder="Ex: João Silva"
-                                       class="w-full border border-vosty-stone bg-vosty-cream/50 px-4 py-3 text-sm focus:outline-none focus:border-vosty-gold">
+                                       class="w-full border border-vosty-line bg-white focus:bg-vosty-goldsoft/40 px-4 py-3 text-sm rounded-sm focus:outline-none focus:border-vosty-gold">
                             </div>
                             <div>
                                 <label id="lbl-loc" class="block text-xs font-semibold uppercase tracking-wider text-vosty-dark mb-2">Cidade / País *</label>
-                                <input type="text" id="client-location" required placeholder="Ex: Portugal, Espanha, França, Itália..."
-                                       class="w-full border border-vosty-stone bg-vosty-cream/50 px-4 py-3 text-sm focus:outline-none focus:border-vosty-gold">
+                                <input type="text" id="client-location" required placeholder="Ex: Portugal, Europa..."
+                                       class="w-full border border-vosty-line bg-white focus:bg-vosty-goldsoft/40 px-4 py-3 text-sm rounded-sm focus:outline-none focus:border-vosty-gold">
                             </div>
                         </div>
 
                         <div>
                             <label id="lbl-srv" class="block text-xs font-semibold uppercase tracking-wider text-vosty-dark mb-2">Tipo de Serviço *</label>
                             <select id="service-type"
-                                    class="w-full border border-vosty-stone bg-vosty-cream/50 px-4 py-3 text-sm focus:outline-none focus:border-vosty-gold">
-                                <option value="Marcenaria / Carpintaria / Móveis Sob Medida">Marcenaria / Carpintaria / Móveis Sob Medida</option>
-                                <option value="Cozinha / Roupeiro Sob Medida">Cozinha / Roupeiro Sob Medida</option>
+                                    class="w-full border border-vosty-line bg-white focus:bg-vosty-goldsoft/40 px-4 py-3 text-sm rounded-sm focus:outline-none focus:border-vosty-gold">
+                                <option value="Marcenaria e remodelação">Marcenaria e remodelação</option>
+                                <option value="Móveis / Cozinha / Roupeiro Sob Medida">Móveis / Cozinha / Roupeiro Sob Medida</option>
                                 <option value="Remodelação de Casa de Banho / Cozinha">Remodelação de Casa de Banho / Cozinha</option>
                                 <option value="Remodelação de Apartamento / Divisão">Remodelação de Apartamento / Divisão</option>
                                 <option value="Piso Flutuante / Chão / Cerâmica / Pintura / Pladur">Piso Flutuante / Chão / Cerâmica / Pintura / Pladur</option>
-                                <option value="Obras / Espaço Comercial">Obras / Espaço Comercial</option>
                             </select>
                         </div>
 
                         <div>
                             <label id="lbl-desc" class="block text-xs font-semibold uppercase tracking-wider text-vosty-dark mb-2">Detalhes do Projeto</label>
-                            <textarea id="project-details" rows="4" placeholder="Descreva medidas, divisões, acabamentos ou prazos..."
-                                      class="w-full border border-vosty-stone bg-vosty-cream/50 px-4 py-3 text-sm focus:outline-none focus:border-vosty-gold"></textarea>
+                            <textarea id="project-details" rows="4" placeholder="Descreva medidas, divisões ou acabamentos..."
+                                      class="w-full border border-vosty-line bg-white focus:bg-vosty-goldsoft/40 px-4 py-3 text-sm rounded-sm focus:outline-none focus:border-vosty-gold"></textarea>
                         </div>
 
                         <button id="btn-submit" type="submit"
-                                class="w-full bg-vosty-dark hover:bg-vosty-gold text-white text-xs font-semibold uppercase tracking-widest py-4 rounded-sm transition-colors duration-300">
+                                class="w-full bg-vosty-goldlight hover:bg-vosty-gold text-vosty-dark text-xs font-bold uppercase tracking-widest py-4 rounded-sm transition-colors duration-300">
                             Enviar Pedido pelo WhatsApp →
                         </button>
                     </form>
@@ -973,18 +972,18 @@
     <!-- Footer -->
     <footer class="bg-vosty-dark text-white/75 py-12 border-t border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-3">
-                <div class="w-8 h-8 border border-vosty-gold flex items-center justify-center rotate-45">
+            <div class="flex items-center gap-3.5">
+                <div class="w-8 h-8 border border-vosty-goldlight flex items-center justify-center rotate-45">
                     <div class="w-4 h-4 border border-white/60"></div>
                 </div>
-                <div class="pl-1">
-                    <span class="block text-base font-semibold tracking-[0.22em] text-white leading-none">VOSTY</span>
-                    <span class="block text-[9px] tracking-[0.18em] text-white/50 uppercase mt-1">Design • Portugal &amp; Europa</span>
+                <div class="pl-0.5">
+                    <span class="block text-base font-semibold tracking-[0.16em] text-white leading-none">VOSTY DESIGN</span>
+                    <span class="block text-[9px] tracking-[0.14em] text-white/50 uppercase mt-1">Marcenaria e remodelação • Portugal e Europa</span>
                 </div>
             </div>
 
             <p class="text-xs text-white/50 text-center">
-                © 2026 VOSTY DESIGN — Portugal inteiro &amp; toda a Europa • vostydesign@gmail.com
+                © 2026 VOSTY DESIGN — Portugal e Europa • vostydesign@gmail.com
             </p>
 
             <div class="flex flex-wrap items-center gap-5 text-xs">
@@ -998,7 +997,7 @@
 
     <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/351923189914?text=Ol%C3%A1%20VOSTY%20DESIGN!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"
-       class="fixed bottom-6 right-6 z-40 bg-vosty-dark hover:bg-vosty-gold text-white border border-vosty-gold/50 shadow-2xl px-5 py-3.5 rounded-full flex items-center gap-2.5 text-xs font-semibold uppercase tracking-wider transition-all duration-300">
+       class="fixed bottom-6 right-6 z-40 bg-vosty-dark hover:bg-vosty-goldlight hover:text-vosty-dark text-white border border-vosty-goldlight/60 shadow-2xl px-5 py-3.5 rounded-full flex items-center gap-2.5 text-xs font-semibold uppercase tracking-wider transition-all duration-300">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
         WhatsApp
     </a>
@@ -1018,26 +1017,27 @@
         const translations = {
             pt: {
                 langAttr: 'pt-PT',
-                title: 'VOSTY DESIGN | Remodelações, Marcenaria & Móveis Sob Medida — Portugal Inteiro & Europa',
-                desc: 'Marcenaria, carpintaria, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, tetos em pladur, pintura e cerâmica em Portugal inteiro e em toda a Europa.',
-                region: 'Portugal Inteiro & Toda a Europa • Sem Limites de Região',
+                title: 'VOSTY DESIGN | Marcenaria e Remodelação — Portugal e Europa',
+                desc: 'Marcenaria e remodelação, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, tetos em pladur, pintura e cerâmica em Portugal e Europa.',
+                region: 'Portugal e Europa',
+                brand_sub: 'Marcenaria e remodelação',
                 nav_services: 'Especialidades', nav_simulator: 'Simulador', nav_ba: 'Antes & Depois', nav_portfolio: 'Portfólio', nav_videos: 'Vídeos', nav_contact: 'Contactos',
                 cta_simulate: 'Simular Orçamento',
-                hero_badge: 'Portugal Inteiro & Toda a Europa',
+                hero_badge: 'Portugal e Europa',
                 hero_title: 'O seu espaço.<br><span class="text-vosty-gold italic font-medium">A nossa transformação.</span>',
-                hero_desc: 'Marcenaria, carpintaria, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, chão, tetos em pladur, pintura e cerâmica em Portugal inteiro e em toda a Europa.',
+                hero_desc: 'Marcenaria e remodelação, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, chão, tetos em pladur, pintura e cerâmica em Portugal e Europa.',
                 hero_btn_sim: 'Abrir Simulador <span>↓</span>',
                 hero_btn_wa: 'WhatsApp Direto',
                 hero_btn_work: 'Ver Obras Reais',
-                stat_1: 'Sob medida', stat_2: 'Do traço à obra', stat_3: 'Sem limites de zona',
-                serv_kicker: 'Marcenaria, Carpintaria & Obras',
-                serv_title: 'Soluções completas em Portugal e na Europa',
-                s1_title: 'Marcenaria, Móveis & Cozinhas', s1_desc: 'Marcenaria, carpintaria, móveis sob medida, roupeiros sob medida, cozinhas sob medida e closets com precisão e iluminação LED.',
-                s2_title: 'Remodelação de Casa de Banho & Cozinha', s2_desc: 'Remodelação de casa de banho e remodelação de cozinha completas: canalizações, cerâmica, bases de duche e mobiliário à medida.',
+                stat_1: 'Sob medida', stat_2: 'Do traço à obra', stat_3: 'Portugal e Europa',
+                serv_kicker: 'Marcenaria e remodelação',
+                serv_title: 'Soluções completas em Portugal e Europa',
+                s1_title: 'Marcenaria, Móveis & Cozinhas', s1_desc: 'Marcenaria e remodelação, móveis sob medida, roupeiros sob medida, cozinhas sob medida e closets com iluminação LED.',
+                s2_title: 'Remodelação de Casa de Banho & Cozinha', s2_desc: 'Remodelação de casa de banho e remodelação de cozinha completas: canalizações, cerâmica, bases de duche e móveis suspensos.',
                 s3_title: 'Remodelação de Apartamento & Divisões', s3_desc: 'Remodelação de apartamento e remodelação de divisão com planeamento técnico e acabamento de excelência.',
-                s4_title: 'Piso Flutuante, Chão & Cerâmica', s4_desc: 'Piso flutuante, chão flutuante, pavimentos em madeira/vinil e revestimentos cerâmicos com nivelamento rigoroso.',
-                s5_title: 'Tetos em Pladur, Pintura & Painéis', s5_desc: 'Tetos em pladur, iluminação LED, pintura interior, painéis de TV ripados, garrafeiras e estantes feitas à medida.',
-                s6_title: 'Espaços Comerciais & Europa', s6_desc: 'Projetos residenciais e comerciais para todo o Portugal e países da Europa, com orçamento rápido e acompanhamento direto.',
+                s4_title: 'Piso Flutuante, Chão & Cerâmica', s4_desc: 'Piso flutuante, chão flutuante, pavimentos e revestimentos cerâmicos com nivelamento preciso.',
+                s5_title: 'Tetos em Pladur, Pintura & Painéis', s5_desc: 'Tetos em pladur, iluminação LED, pintura interior, painéis de TV ripados, garrafeiras e estantes sob medida.',
+                s6_title: 'Espaços Comerciais & Europa', s6_desc: 'Projetos residenciais e comerciais para Portugal e Europa, com simulação rápida e contacto direto.',
                 sim_title: 'Simule o Seu Orçamento na Hora',
                 sim_desc: 'Utilize o nosso simulador integrado abaixo ou abra em ecrã inteiro.',
                 ba_title: 'Arraste para ver o Antes & Depois',
@@ -1047,156 +1047,160 @@
                 vid_title: 'Da Obra ao Acabamento Final',
                 vid_desc: 'Acompanhe em vídeo o nosso processo de fabrico, montagem e entrega final.',
                 cta_sec_title: 'Pronto para transformar o seu espaço?',
-                cta_sec_desc: 'Atendemos em todo o território de Portugal e em toda a Europa. Envie mensagem por e-mail, WhatsApp ou Instagram.',
-                area_text: 'Portugal inteiro & toda a Europa',
+                cta_sec_desc: 'Atendemos em Portugal e Europa. Envie mensagem por e-mail, WhatsApp ou Instagram.',
+                area_text: 'Portugal e Europa',
                 form_title: 'Pedir Orçamento via WhatsApp',
                 lbl_name: 'O seu Nome *', lbl_loc: 'Cidade / País *', lbl_srv: 'Tipo de Serviço *', lbl_desc: 'Detalhes do Projeto',
                 btn_submit: 'Enviar Pedido pelo WhatsApp →'
             },
             es: {
                 langAttr: 'es',
-                title: 'VOSTY DESIGN | Carpintería a Medida & Reformas — Todo Portugal y Europa',
-                desc: 'Carpintería, armarios y cocinas a medida, reformas de baño, cocina, piso y habitaciones, tarima flotante, pladur, pintura y cerámica en todo Portugal y Europa.',
-                region: 'Todo Portugal & Toda Europa • Sin Límites de Zona',
+                title: 'VOSTY DESIGN | Carpintería y Reforma — Portugal y Europa',
+                desc: 'Carpintería y reforma, muebles a medida, cocinas, armarios, reforma de baño, piso y habitaciones, tarima flotante, pladur, pintura y cerámica en Portugal y Europa.',
+                region: 'Portugal y Europa',
+                brand_sub: 'Carpintería y reforma',
                 nav_services: 'Servicios', nav_simulator: 'Simulador', nav_ba: 'Antes y Después', nav_portfolio: 'Portafolio', nav_videos: 'Vídeos', nav_contact: 'Contacto',
                 cta_simulate: 'Simular Presupuesto',
-                hero_badge: 'Todo Portugal & Toda Europa',
+                hero_badge: 'Portugal y Europa',
                 hero_title: 'Tu espacio.<br><span class="text-vosty-gold italic font-medium">Nuestra transformación.</span>',
-                hero_desc: 'Carpintería, muebles y cocinas a medida, reforma de baño, piso y estancias, tarima flotante, techos de pladur, pintura y cerámica en todo Portugal y Europa.',
+                hero_desc: 'Carpintería y reforma, muebles y cocinas a medida, reforma de baño, piso y habitaciones, tarima flotante, pladur, pintura y cerámica en Portugal y Europa.',
                 hero_btn_sim: 'Abrir Simulador <span>↓</span>',
                 hero_btn_wa: 'WhatsApp Directo',
                 hero_btn_work: 'Ver Proyectos',
-                stat_1: 'A medida', stat_2: 'Del plano a la obra', stat_3: 'Sin límites de zona',
-                serv_kicker: 'Carpintería & Obras',
+                stat_1: 'A medida', stat_2: 'Del plano a la obra', stat_3: 'Portugal y Europa',
+                serv_kicker: 'Carpintería y reforma',
                 serv_title: 'Soluciones completas en Portugal y Europa',
-                s1_title: 'Carpintería, Muebles y Cocinas', s1_desc: 'Muebles, cocinas y armarios a medida, vestidores y acabados con iluminación LED.',
-                s2_title: 'Reforma de Baño y Cocina', s2_desc: 'Reforma integral de baño y cocina: fontanería, cerámica, platos de ducha y muebles a medida.',
-                s3_title: 'Reforma de Piso y Estancias', s3_desc: 'Reforma de piso, apartamentos y habitaciones con planificación técnica y calidad.',
-                s4_title: 'Tarima Flotante, Suelos y Cerámica', s4_desc: 'Instalación de tarima flotante, suelos laminados/vinílicos y revestimientos cerámicos.',
-                s5_title: 'Techos Pladur, Pintura y Paneles', s5_desc: 'Techos de pladur con LED, pintura interior, paneles TV y muebles personalizados.',
-                s6_title: 'Comercios y Toda Europa', s6_desc: 'Proyectos para todo Portugal y países de Europa.',
+                s1_title: 'Carpintería, Muebles y Cocinas', s1_desc: 'Muebles, cocinas y armarios a medida con iluminación LED.',
+                s2_title: 'Reforma de Baño y Cocina', s2_desc: 'Reforma integral de baño y cocina, cerámica, duchas y muebles.',
+                s3_title: 'Reforma de Piso y Estancias', s3_desc: 'Reforma de piso, apartamentos y habitaciones con calidad.',
+                s4_title: 'Tarima Flotante, Suelos y Cerámica', s4_desc: 'Tarima flotante, suelos y revestimientos cerámicos.',
+                s5_title: 'Techos Pladur, Pintura y Paneles', s5_desc: 'Techos pladur con LED, pintura, paneles TV y muebles.',
+                s6_title: 'Comercios y Europa', s6_desc: 'Proyectos en Portugal y Europa.',
                 sim_title: 'Simula tu Presupuesto al Instante',
                 sim_desc: 'Usa el simulador integrado o ábrelo a pantalla completa.',
                 ba_title: 'Arrastra para ver el Antes y Después',
-                ba_desc: 'Desliza el control central para comparar el estado inicial y el resultado final.',
+                ba_desc: 'Desliza el control central para comparar el antes y el después.',
                 port_title: 'Proyectos Ejecutados',
-                port_desc: 'Filtra por categoría o haz clic en cualquier foto para ampliarla.',
+                port_desc: 'Filtra por categoría o haz clic en cualquier foto.',
                 vid_title: 'De la Obra al Acabado Final',
-                vid_desc: 'Mira en vídeo nuestro proceso de fabricación, montaje y entrega.',
+                vid_desc: 'Mira en vídeo fabricación, montaje y resultado final.',
                 cta_sec_title: '¿Listo para transformar tu espacio?',
-                cta_sec_desc: 'Atendemos en todo Portugal y en toda Europa por correo, WhatsApp o Instagram.',
-                area_text: 'Todo Portugal y toda Europa',
+                cta_sec_desc: 'Atendemos en Portugal y Europa por correo, WhatsApp o Instagram.',
+                area_text: 'Portugal y Europa',
                 form_title: 'Solicitar Presupuesto por WhatsApp',
                 lbl_name: 'Tu Nombre *', lbl_loc: 'Ciudad / País *', lbl_srv: 'Tipo de Servicio *', lbl_desc: 'Detalles del Proyecto',
                 btn_submit: 'Enviar por WhatsApp →'
             },
             fr: {
                 langAttr: 'fr',
-                title: 'VOSTY DESIGN | Menuiserie sur Mesure & Rénovation — Tout le Portugal & Europe',
-                desc: 'Menuiserie, dressings, cuisines, rénovation de salle de bain, appartement et pièces, parquet flottant, placo, peinture et carrelage dans tout le Portugal et en Europe.',
-                region: 'Tout le Portugal & Toute l’Europe • Sans Limite de Zone',
+                title: 'VOSTY DESIGN | Menuiserie et Rénovation — Portugal et Europe',
+                desc: 'Menuiserie et rénovation, meubles sur mesure, cuisines, dressings, rénovation de salle de bain, appartement et pièces, parquet flottant, placo, peinture et carrelage au Portugal et en Europe.',
+                region: 'Portugal et Europe',
+                brand_sub: 'Menuiserie et rénovation',
                 nav_services: 'Prestations', nav_simulator: 'Simulateur', nav_ba: 'Avant / Après', nav_portfolio: 'Portfolio', nav_videos: 'Vidéos', nav_contact: 'Contact',
                 cta_simulate: 'Simuler un Devis',
-                hero_badge: 'Tout le Portugal & Toute l’Europe',
+                hero_badge: 'Portugal et Europe',
                 hero_title: 'Votre espace.<br><span class="text-vosty-gold italic font-medium">Notre transformation.</span>',
-                hero_desc: 'Menuiserie, meubles et cuisines sur mesure, rénovation de salle de bain, appartement et pièces, parquet flottant, placo, peinture et carrelage au Portugal et en Europe.',
+                hero_desc: 'Menuiserie et rénovation, meubles sur mesure, cuisines, dressings, rénovation de salle de bain, appartement et pièces, parquet flottant, placo, peinture et carrelage au Portugal et en Europe.',
                 hero_btn_sim: 'Ouvrir le Simulateur <span>↓</span>',
                 hero_btn_wa: 'WhatsApp Direct',
                 hero_btn_work: 'Voir les Réalisations',
-                stat_1: 'Sur mesure', stat_2: 'Du plan au chantier', stat_3: 'Sans limite de zone',
-                serv_kicker: 'Menuiserie & Travaux',
+                stat_1: 'Sur mesure', stat_2: 'Du plan au chantier', stat_3: 'Portugal et Europe',
+                serv_kicker: 'Menuiserie et rénovation',
                 serv_title: 'Solutions complètes au Portugal et en Europe',
-                s1_title: 'Menuiserie, Meubles & Cuisines', s1_desc: 'Cuisines, dressings et meubles sur mesure avec finitions soignées et éclairage LED.',
-                s2_title: 'Rénovation Salle de Bain & Cuisine', s2_desc: 'Rénovation complète de salle de bain et cuisine, plomberie, carrelage et rangements.',
-                s3_title: 'Rénovation Appartement & Pièces', s3_desc: 'Rénovation d’appartement et aménagement de pièces avec suivi complet.',
-                s4_title: 'Parquet Flottant, Sols & Carrelage', s4_desc: 'Pose de parquet flottant, sols stratifiés/vinyles et carrelage.',
-                s5_title: 'Plafonds Placo, Peinture & Meubles', s5_desc: 'Plafonds placo avec LED, peinture intérieure, panneaux TV et rangements sur mesure.',
-                s6_title: 'Espaces Commerciaux & Europe', s6_desc: 'Projets dans tout le Portugal et partout en Europe.',
+                s1_title: 'Menuiserie, Meubles & Cuisines', s1_desc: 'Cuisines, dressings et meubles sur mesure avec éclairage LED.',
+                s2_title: 'Rénovation Salle de Bain & Cuisine', s2_desc: 'Rénovation complète de salle de bain et cuisine.',
+                s3_title: 'Rénovation Appartement & Pièces', s3_desc: 'Rénovation d’appartement et de pièces avec suivi complet.',
+                s4_title: 'Parquet Flottant, Sols & Carrelage', s4_desc: 'Pose de parquet flottant, sols et carrelage.',
+                s5_title: 'Plafonds Placo, Peinture & Meubles', s5_desc: 'Plafonds placo avec LED, peinture et panneaux TV.',
+                s6_title: 'Espaces Commerciaux & Europe', s6_desc: 'Projets au Portugal et en Europe.',
                 sim_title: 'Simulez votre Devis en Ligne',
                 sim_desc: 'Utilisez le simulateur intégré ou ouvrez-le en plein écran.',
                 ba_title: 'Glissez pour voir l’Avant / Après',
-                ba_desc: 'Déplacez le curseur pour comparer l’état initial et le résultat final.',
+                ba_desc: 'Déplacez le curseur pour comparer avant et après.',
                 port_title: 'Projets Réalisés',
-                port_desc: 'Filtrez par catégorie ou cliquez sur une photo pour l’agrandir.',
+                port_desc: 'Filtrez par catégorie ou cliquez sur une photo.',
                 vid_title: 'Du Chantier à la Finition',
-                vid_desc: 'Découvrez en vidéo la fabrication, la pose et le rendu final.',
+                vid_desc: 'Découvrez en vidéo fabrication, pose et rendu final.',
                 cta_sec_title: 'Prêt à transformer votre espace ?',
-                cta_sec_desc: 'Intervention dans tout le Portugal et toute l’Europe par e-mail, WhatsApp ou Instagram.',
-                area_text: 'Tout le Portugal & toute l’Europe',
+                cta_sec_desc: 'Intervention au Portugal et en Europe par e-mail, WhatsApp ou Instagram.',
+                area_text: 'Portugal et Europe',
                 form_title: 'Demander un Devis via WhatsApp',
                 lbl_name: 'Votre Nom *', lbl_loc: 'Ville / Pays *', lbl_srv: 'Type de Prestation *', lbl_desc: 'Détails du Projet',
                 btn_submit: 'Envoyer sur WhatsApp →'
             },
             en: {
                 langAttr: 'en',
-                title: 'VOSTY DESIGN | Bespoke Joinery & Renovation — All of Portugal & Europe',
-                desc: 'Joinery, custom furniture, kitchens, wardrobes, bathroom, apartment and room renovation, floating floors, drywall ceilings, painting and tiling across all of Portugal and Europe.',
-                region: 'All of Portugal & All of Europe • No Area Limits',
+                title: 'VOSTY DESIGN | Joinery and Renovation — Portugal and Europe',
+                desc: 'Joinery and renovation, custom furniture, kitchens, wardrobes, bathroom, apartment and room renovation, floating floors, drywall ceilings, painting and tiling across Portugal and Europe.',
+                region: 'Portugal and Europe',
+                brand_sub: 'Joinery and renovation',
                 nav_services: 'Services', nav_simulator: 'Simulator', nav_ba: 'Before & After', nav_portfolio: 'Portfolio', nav_videos: 'Videos', nav_contact: 'Contact',
                 cta_simulate: 'Get a Quote',
-                hero_badge: 'All of Portugal & All of Europe',
+                hero_badge: 'Portugal and Europe',
                 hero_title: 'Your space.<br><span class="text-vosty-gold italic font-medium">Our transformation.</span>',
-                hero_desc: 'Joinery, bespoke furniture, kitchens, wardrobes, bathroom, apartment and room remodeling, floating floors, drywall ceilings, painting and ceramic tiles across all of Portugal and Europe.',
+                hero_desc: 'Joinery and renovation, bespoke furniture, kitchens, wardrobes, bathroom, apartment and room remodeling, floating floors, drywall ceilings, painting and ceramic tiles across Portugal and Europe.',
                 hero_btn_sim: 'Open Simulator <span>↓</span>',
                 hero_btn_wa: 'Direct WhatsApp',
                 hero_btn_work: 'View Projects',
-                stat_1: 'Bespoke made', stat_2: 'From plan to build', stat_3: 'All of PT & Europe',
-                serv_kicker: 'Joinery & Remodeling',
+                stat_1: 'Bespoke made', stat_2: 'From plan to build', stat_3: 'Portugal and Europe',
+                serv_kicker: 'Joinery and renovation',
                 serv_title: 'Complete solutions across Portugal and Europe',
-                s1_title: 'Joinery, Furniture & Kitchens', s1_desc: 'Custom kitchens, fitted wardrobes and bespoke furniture with precision and LED lighting.',
-                s2_title: 'Bathroom & Kitchen Remodeling', s2_desc: 'Full bathroom and kitchen renovations including plumbing, tiling, showers and custom units.',
-                s3_title: 'Apartment & Room Renovation', s3_desc: 'Complete apartment and room remodeling with clear planning and clean execution.',
-                s4_title: 'Floating Floors, Flooring & Tiling', s4_desc: 'Installation of floating floors, laminate/vinyl flooring and ceramic wall & floor tiles.',
-                s5_title: 'Drywall Ceilings, Painting & Panels', s5_desc: 'Drywall ceilings with LED, interior painting, fluted TV panels and custom shelving.',
-                s6_title: 'Commercial Spaces & Europe', s6_desc: 'Residential and commercial projects across all of Portugal and Europe.',
+                s1_title: 'Joinery, Furniture & Kitchens', s1_desc: 'Custom kitchens, wardrobes and bespoke furniture with LED lighting.',
+                s2_title: 'Bathroom & Kitchen Remodeling', s2_desc: 'Full bathroom and kitchen renovations.',
+                s3_title: 'Apartment & Room Renovation', s3_desc: 'Complete apartment and room remodeling.',
+                s4_title: 'Floating Floors, Flooring & Tiling', s4_desc: 'Floating floors, flooring and ceramic tiling.',
+                s5_title: 'Drywall Ceilings, Painting & Panels', s5_desc: 'Drywall ceilings with LED, painting and TV panels.',
+                s6_title: 'Commercial Spaces & Europe', s6_desc: 'Projects across Portugal and Europe.',
                 sim_title: 'Simulate Your Estimate Instantly',
                 sim_desc: 'Use the embedded simulator below or open it in full screen.',
                 ba_title: 'Drag to See Before & After',
-                ba_desc: 'Slide the handle to compare the original condition with the finished result.',
+                ba_desc: 'Slide the handle to compare before and after.',
                 port_title: 'Completed Projects',
-                port_desc: 'Filter by category or click any photo to view full screen.',
+                port_desc: 'Filter by category or click any photo.',
                 vid_title: 'From Site Work to Final Finish',
                 vid_desc: 'Watch our craft, installation and final results on video.',
                 cta_sec_title: 'Ready to transform your space?',
-                cta_sec_desc: 'Serving all of Portugal and all of Europe via email, WhatsApp or Instagram.',
-                area_text: 'All of Portugal & all of Europe',
+                cta_sec_desc: 'Serving Portugal and Europe via email, WhatsApp or Instagram.',
+                area_text: 'Portugal and Europe',
                 form_title: 'Request a Quote via WhatsApp',
                 lbl_name: 'Your Name *', lbl_loc: 'City / Country *', lbl_srv: 'Service Type *', lbl_desc: 'Project Details',
                 btn_submit: 'Send via WhatsApp →'
             },
             it: {
                 langAttr: 'it',
-                title: 'VOSTY DESIGN | Falegnameria su Misura & Ristrutturazioni — Tutto il Portogallo & Europa',
-                desc: 'Falegnameria, arredi e cucine su misura, armadi, ristrutturazione bagno, appartamento e stanze, pavimento flottante, cartongesso, tinteggiatura e piastrelle in tutto il Portogallo e in Europa.',
-                region: 'Tutto il Portogallo & Tutta l’Europa • Senza Limiti di Zona',
+                title: 'VOSTY DESIGN | Falegnameria e Ristrutturazione — Portogallo e Europa',
+                desc: 'Falegnameria e ristrutturazione, arredi su misura, cucine, armadi, ristrutturazione bagno, appartamento e stanze, pavimento flottante, cartongesso, tinteggiatura e piastrelle in Portogallo e Europa.',
+                region: 'Portogallo e Europa',
+                brand_sub: 'Falegnameria e ristrutturazione',
                 nav_services: 'Servizi', nav_simulator: 'Simulatore', nav_ba: 'Prima e Dopo', nav_portfolio: 'Portfolio', nav_videos: 'Video', nav_contact: 'Contatti',
                 cta_simulate: 'Simula Preventivo',
-                hero_badge: 'Tutto il Portogallo & Tutta l’Europa',
+                hero_badge: 'Portogallo e Europa',
                 hero_title: 'Il tuo spazio.<br><span class="text-vosty-gold italic font-medium">La nostra trasformazione.</span>',
-                hero_desc: 'Falegnameria, arredi e cucine su misura, armadi, ristrutturazione bagno, appartamento e stanze, pavimento flottante, cartongesso, tinteggiatura e ceramiche in tutto il Portogallo e in Europa.',
+                hero_desc: 'Falegnameria e ristrutturazione, arredi su misura, cucine, armadi, ristrutturazione bagno, appartamento e stanze, pavimento flottante, cartongesso, tinteggiatura e ceramiche in Portogallo e Europa.',
                 hero_btn_sim: 'Apri Simulatore <span>↓</span>',
                 hero_btn_wa: 'WhatsApp Diretto',
                 hero_btn_work: 'Vedi Lavori',
-                stat_1: 'Su misura', stat_2: 'Dal progetto all’opera', stat_3: 'Tutto PT & Europa',
-                serv_kicker: 'Falegnameria & Lavori',
-                serv_title: 'Soluzioni complete in Portogallo e in Europa',
-                s1_title: 'Falegnameria, Arredi e Cucine', s1_desc: 'Cucine, armadi e mobili su misura con finiture curate e illuminazione LED.',
-                s2_title: 'Ristrutturazione Bagno e Cucina', s2_desc: 'Ristrutturazione completa di bagno e cucina, impianti, piastrelle e mobili su misura.',
-                s3_title: 'Ristrutturazione Appartamento e Stanze', s3_desc: 'Ristrutturazione di appartamenti e singoli ambienti con gestione completa.',
-                s4_title: 'Pavimento Flottante, Pavimenti e Ceramica', s4_desc: 'Posa di pavimento flottante, laminato/LVT e rivestimenti in ceramica.',
-                s5_title: 'Cartongesso, Tinteggiatura e Pannelli', s5_desc: 'Controsoffitti in cartongesso con LED, tinteggiatura, pareti TV e librerie su misura.',
-                s6_title: 'Spazi Commerciali ed Europa', s6_desc: 'Progetti in tutto il Portogallo e in tutta Europa.',
+                stat_1: 'Su misura', stat_2: 'Dal progetto all’opera', stat_3: 'Portogallo e Europa',
+                serv_kicker: 'Falegnameria e ristrutturazione',
+                serv_title: 'Soluzioni complete in Portogallo e Europa',
+                s1_title: 'Falegnameria, Arredi e Cucine', s1_desc: 'Cucine, armadi e mobili su misura con illuminazione LED.',
+                s2_title: 'Ristrutturazione Bagno e Cucina', s2_desc: 'Ristrutturazione completa di bagno e cucina.',
+                s3_title: 'Ristrutturazione Appartamento e Stanze', s3_desc: 'Ristrutturazione di appartamenti e ambienti.',
+                s4_title: 'Pavimento Flottante, Pavimenti e Ceramica', s4_desc: 'Pavimento flottante, pavimenti e ceramica.',
+                s5_title: 'Cartongesso, Tinteggiatura e Pannelli', s5_desc: 'Cartongesso con LED, tinteggiatura e pannelli TV.',
+                s6_title: 'Spazi Commerciali ed Europa', s6_desc: 'Progetti in Portogallo e Europa.',
                 sim_title: 'Simula il tuo Preventivo Subito',
                 sim_desc: 'Usa il simulatore integrato o aprilo a schermo intero.',
                 ba_title: 'Trascina per vedere Prima e Dopo',
-                ba_desc: 'Scorri il cursore centrale per confrontare lo stato iniziale e il risultato finale.',
+                ba_desc: 'Scorri il cursore per confrontare prima e dopo.',
                 port_title: 'Progetti Realizzati',
-                port_desc: 'Filtra per categoria o clicca su una foto per ingrandirla.',
+                port_desc: 'Filtra per categoria o clicca su una foto.',
                 vid_title: 'Dal Cantiere alla Finitura Finale',
                 vid_desc: 'Guarda in video lavorazione, posa e risultato finale.',
                 cta_sec_title: 'Pronto a trasformare il tuo spazio?',
-                cta_sec_desc: 'Operiamo in tutto il Portogallo e in tutta Europa via e-mail, WhatsApp o Instagram.',
-                area_text: 'Tutto il Portogallo & tutta l’Europa',
+                cta_sec_desc: 'Operiamo in Portogallo e Europa via e-mail, WhatsApp o Instagram.',
+                area_text: 'Portogallo e Europa',
                 form_title: 'Richiedi Preventivo via WhatsApp',
                 lbl_name: 'Il tuo Nome *', lbl_loc: 'Città / Paese *', lbl_srv: 'Tipo di Servizio *', lbl_desc: 'Dettagli del Progetto',
                 btn_submit: 'Invia su WhatsApp →'
@@ -1212,6 +1216,7 @@
 
             const map = {
                 'topbar-region': t.region,
+                'brand-sub': t.brand_sub,
                 'hero-badge': t.hero_badge,
                 'hero-title': t.hero_title,
                 'hero-desc': t.hero_desc,
