@@ -59,6 +59,17 @@
         }
     </script>
     <style>
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: clip;
+        }
+        section,
+        header,
+        footer {
+            max-width: 100%;
+            overflow-x: clip;
+        }
         .cad-grid {
             background-color: #FFFFFF;
             background-image:
@@ -96,18 +107,14 @@
             letter-spacing: 0.14em;
         }
         .glass-nav {
-            background: rgba(255, 255, 255, 0.92);
+            background: rgba(255, 255, 255, 0.94);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
         }
+        /* Mantém todas as seções visíveis para evitar telas brancas no telemóvel */
         .reveal {
-            opacity: 0;
-            transform: translateY(18px);
-            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .reveal.visible {
             opacity: 1;
-            transform: translateY(0);
+            transform: none;
         }
         .ba-container {
             position: relative;
@@ -163,6 +170,34 @@
             color: #141518;
             font-weight: 700;
         }
+        @media (max-width: 640px) {
+            .cad-frame::before {
+                top: 0;
+                left: 0;
+                width: 22px;
+                height: 22px;
+            }
+            .cad-frame::after {
+                bottom: 0;
+                right: 0;
+                width: 22px;
+                height: 22px;
+            }
+            header .brand-title {
+                font-size: 15px !important;
+                letter-spacing: 0.1em !important;
+            }
+            header .brand-sub-text {
+                font-size: 8.5px !important;
+                letter-spacing: 0.08em !important;
+            }
+            header .header-cta-btn {
+                padding: 9px 10px !important;
+                font-size: 10px !important;
+                letter-spacing: 0.06em !important;
+                white-space: nowrap;
+            }
+        }
     </style>
 </head>
 <body class="bg-white text-vosty-dark antialiased selection:bg-vosty-goldlight selection:text-vosty-dark">
@@ -183,7 +218,7 @@
                 <button type="button" onclick="setLanguage('it')" data-lang="it" class="lang-btn px-2.5 py-0.5 rounded-full text-[11px] hover:bg-white/15 transition">IT</button>
             </div>
 
-            <div class="flex flex-wrap items-center gap-4 font-medium">
+            <div class="flex flex-wrap items-center gap-4 font-medium break-all sm:break-normal">
                 <a href="https://instagram.com/vostydesign_remodelacoes" target="_blank" rel="noopener" class="hover:text-vosty-goldlight transition">@vostydesign_remodelacoes</a>
                 <a href="mailto:vostydesign@gmail.com" class="hover:text-vosty-goldlight transition">vostydesign@gmail.com</a>
                 <a href="tel:+351923189914" class="text-vosty-goldlight hover:underline">+351 923 189 914</a>
@@ -193,14 +228,14 @@
 
     <!-- Navigation -->
     <header class="sticky top-0 z-40 glass-nav border-b border-vosty-line">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-            <a href="#" class="flex items-center gap-3.5 group shrink-0">
-                <div class="w-10 h-10 border border-vosty-gold flex items-center justify-center rotate-45 group-hover:rotate-90 transition-transform duration-500">
-                    <div class="w-6 h-6 border border-vosty-dark/60"></div>
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4">
+            <a href="#" class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 border border-vosty-gold flex items-center justify-center rotate-45 group-hover:rotate-90 transition-transform duration-500 shrink-0">
+                    <div class="w-4 h-4 sm:w-6 sm:h-6 border border-vosty-dark/60"></div>
                 </div>
-                <div class="pl-0.5">
-                    <span class="block text-xl font-semibold tracking-[0.16em] text-vosty-dark leading-none">VOSTY DESIGN</span>
-                    <span id="brand-sub" class="block text-[10px] tracking-[0.14em] text-vosty-muted uppercase mt-1">Marcenaria e remodelação</span>
+                <div class="pl-0.5 min-w-0">
+                    <span class="brand-title block text-lg sm:text-xl font-semibold tracking-[0.14em] sm:tracking-[0.16em] text-vosty-dark leading-none truncate">VOSTY DESIGN</span>
+                    <span id="brand-sub" class="brand-sub-text block text-[9px] sm:text-[10px] tracking-[0.12em] sm:tracking-[0.14em] text-vosty-muted uppercase mt-1 truncate">Marcenaria e remodelação</span>
                 </div>
             </a>
 
@@ -213,9 +248,9 @@
                 <a href="#orcamento" data-i18n="nav_contact" class="hover:text-vosty-gold transition">Contactos</a>
             </nav>
 
-            <div class="flex items-center gap-2.5 shrink-0">
+            <div class="flex items-center gap-2 shrink-0">
                 <a href="#simulador" data-i18n="cta_simulate"
-                   class="bg-vosty-goldlight hover:bg-vosty-gold text-vosty-dark text-xs font-bold uppercase tracking-widest px-4 sm:px-5 py-3 rounded-sm transition-all duration-300 shadow-xs">
+                   class="header-cta-btn bg-vosty-goldlight hover:bg-vosty-gold text-vosty-dark text-xs font-bold uppercase tracking-widest px-4 sm:px-5 py-3 rounded-sm transition-all duration-300 shadow-xs whitespace-nowrap">
                     Simular Orçamento
                 </a>
             </div>
@@ -223,7 +258,7 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="relative overflow-hidden border-b border-vosty-line cad-grid">
+    <section class="relative border-b border-vosty-line cad-grid">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
             <div class="flex items-center justify-between text-[10px] cad-dim-tag text-vosty-muted border-b border-dashed border-vosty-line pb-2">
                 <span>|← 00.00 m</span>
@@ -234,7 +269,7 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
             <div class="grid lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-6 space-y-7">
+                <div class="lg:col-span-6 space-y-7 min-w-0">
                     <div id="hero-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-vosty-goldsoft border border-vosty-goldlight text-vosty-dark text-xs font-semibold tracking-widest uppercase rounded-sm">
                         <span class="w-1.5 h-1.5 rounded-full bg-vosty-gold"></span>
                         Portugal e Europa
@@ -264,23 +299,23 @@
                         </a>
                     </div>
 
-                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-vosty-line">
+                    <div class="grid grid-cols-3 gap-4 sm:gap-6 pt-8 border-t border-vosty-line">
                         <div>
-                            <p class="font-serif text-3xl font-bold text-vosty-dark">100%</p>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-vosty-dark">100%</p>
                             <p data-i18n="stat_1" class="text-xs text-vosty-muted mt-1">Sob medida</p>
                         </div>
                         <div>
-                            <p class="font-serif text-3xl font-bold text-vosty-dark">01 : 01</p>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-vosty-dark">01 : 01</p>
                             <p data-i18n="stat_2" class="text-xs text-vosty-muted mt-1">Do traço à obra</p>
                         </div>
                         <div>
-                            <p class="font-serif text-3xl font-bold text-vosty-dark">PT • EU</p>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-vosty-dark">PT • EU</p>
                             <p data-i18n="stat_3" class="text-xs text-vosty-muted mt-1">Portugal e Europa</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="lg:col-span-6">
+                <div class="lg:col-span-6 min-w-0">
                     <div class="cad-frame relative bg-vosty-charcoal p-3 sm:p-4 shadow-xl rounded-sm">
                         <div class="flex items-center justify-between text-[10px] cad-dim-tag text-vosty-goldlight pb-2 px-1">
                             <span>COTA A — 3.80 m</span>
@@ -291,13 +326,13 @@
                                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 cursor-pointer"
                                  onclick="openLightbox('01.png', 'VOSTY DESIGN — Marcenaria e Remodelação')">
                         </div>
-                        <div class="bg-vosty-dark text-white px-5 py-4 flex items-center justify-between mt-3">
-                            <div>
-                                <p class="text-[11px] uppercase tracking-widest text-vosty-goldlight">VOSTY DESIGN • Portugal e Europa</p>
-                                <p class="text-sm font-medium mt-0.5">Marcenaria e remodelação sob medida</p>
+                        <div class="bg-vosty-dark text-white px-4 sm:px-5 py-4 flex items-center justify-between gap-2 mt-3">
+                            <div class="min-w-0">
+                                <p class="text-[11px] uppercase tracking-widest text-vosty-goldlight truncate">VOSTY DESIGN • Portugal e Europa</p>
+                                <p class="text-sm font-medium mt-0.5 truncate">Marcenaria e remodelação sob medida</p>
                             </div>
                             <button onclick="openLightbox('01.png', 'VOSTY DESIGN — Marcenaria e Remodelação')"
-                                    class="text-xs uppercase tracking-wider text-vosty-goldlight hover:underline">
+                                    class="text-xs uppercase tracking-wider text-vosty-goldlight hover:underline shrink-0">
                                 Ampliar
                             </button>
                         </div>
@@ -418,7 +453,7 @@
                     src="https://vostydesign-marcenaria.github.io/vosty-orcamentos/orcamentos.html"
                     title="Simulador de Orçamentos VOSTY DESIGN"
                     loading="lazy"
-                    class="w-full h-[780px] sm:h-[860px] border-0">
+                    class="w-full h-[680px] sm:h-[820px] border-0">
                 </iframe>
             </div>
         </div>
@@ -440,11 +475,11 @@
             </div>
 
             <div class="grid lg:grid-cols-2 gap-10">
-                <div class="space-y-4">
+                <div class="space-y-4 min-w-0">
                     <div class="ba-container aspect-[4/3] bg-black border border-white/15 shadow-xl rounded-sm" data-ba>
-                        <img src="68.png" alt="Depois — Cozinha remodelada azul-marinho e branca com ripado" class="ba-after">
+                        <img src="68.png" alt="Depois — Cozinha remodelada azul-marinho e branca com ripado" loading="lazy" class="ba-after">
                         <div class="ba-before-wrapper">
-                            <img src="69...png" alt="Antes — Cozinha antiga" class="ba-before">
+                            <img src="69...png" alt="Antes — Cozinha antiga" loading="lazy" class="ba-before">
                         </div>
                         <span class="absolute top-4 left-4 z-10 bg-black/75 text-white text-[11px] font-semibold uppercase tracking-widest px-3 py-1">Antes</span>
                         <span class="absolute top-4 right-4 z-10 bg-vosty-goldlight text-vosty-dark text-[11px] font-bold uppercase tracking-widest px-3 py-1">Depois</span>
@@ -456,11 +491,11 @@
                     </div>
                 </div>
 
-                <div class="space-y-4">
+                <div class="space-y-4 min-w-0">
                     <div class="ba-container aspect-[4/3] bg-black border border-white/15 shadow-xl rounded-sm" data-ba>
-                        <img src="51.png" alt="Depois — Casa de banho remodelada" class="ba-after">
+                        <img src="51.png" alt="Depois — Casa de banho remodelada" loading="lazy" class="ba-after">
                         <div class="ba-before-wrapper">
-                            <img src="59.jpeg" alt="Antes — Casa de banho antiga" class="ba-before">
+                            <img src="59.jpeg" alt="Antes — Casa de banho antiga" loading="lazy" class="ba-before">
                         </div>
                         <span class="absolute top-4 left-4 z-10 bg-black/75 text-white text-[11px] font-semibold uppercase tracking-widest px-3 py-1">Antes</span>
                         <span class="absolute top-4 right-4 z-10 bg-vosty-goldlight text-vosty-dark text-[11px] font-bold uppercase tracking-widest px-3 py-1">Depois</span>
@@ -831,7 +866,7 @@
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="bg-vosty-surface border border-vosty-line overflow-hidden flex flex-col rounded-sm">
                     <div class="aspect-[9/16] bg-black relative">
-                        <video controls playsinline preload="metadata" poster="62.png" class="w-full h-full object-cover">
+                        <video controls playsinline preload="none" poster="62.png" class="w-full h-full object-cover">
                             <source src="Antes e depois da remodelação integral da cozinha azul e branca.mp4" type="video/mp4">
                         </video>
                     </div>
@@ -846,7 +881,7 @@
 
                 <div class="bg-vosty-surface border border-vosty-line overflow-hidden flex flex-col rounded-sm">
                     <div class="aspect-[9/16] bg-black relative">
-                        <video controls playsinline preload="metadata" poster="01.png" class="w-full h-full object-cover">
+                        <video controls playsinline preload="none" poster="01.png" class="w-full h-full object-cover">
                             <source src="Tour completo pela remodelação da cozinha moderna em antracite.mp4" type="video/mp4">
                         </video>
                     </div>
@@ -861,7 +896,7 @@
 
                 <div class="bg-vosty-surface border border-vosty-line overflow-hidden flex flex-col rounded-sm">
                     <div class="aspect-[9/16] bg-black relative">
-                        <video controls playsinline preload="metadata" poster="70.png" class="w-full h-full object-cover">
+                        <video controls playsinline preload="none" poster="70.png" class="w-full h-full object-cover">
                             <source src="Transformação completa do espaço comercial THAY Beauty Boutique.mp4" type="video/mp4">
                         </video>
                     </div>
@@ -881,7 +916,7 @@
     <section id="orcamento" class="py-20 bg-vosty-surface cad-grid reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 items-start">
-                <div class="lg:col-span-5 space-y-6">
+                <div class="lg:col-span-5 space-y-6 min-w-0">
                     <p class="text-xs font-semibold uppercase tracking-[0.2em] text-vosty-gold">Fale Connosco</p>
                     <h2 id="cta-sec-title" class="font-serif text-4xl sm:text-5xl font-semibold text-vosty-dark leading-tight">
                         Pronto para transformar o seu espaço?
@@ -894,7 +929,7 @@
                         <div>
                             <p class="text-xs uppercase tracking-widest text-vosty-muted">E-mail Oficial</p>
                             <div class="flex flex-wrap items-center gap-3 mt-1">
-                                <a href="mailto:vostydesign@gmail.com" class="text-lg font-semibold text-vosty-dark hover:text-vosty-gold transition">
+                                <a href="mailto:vostydesign@gmail.com" class="text-lg font-semibold text-vosty-dark hover:text-vosty-gold transition break-all">
                                     vostydesign@gmail.com
                                 </a>
                                 <button type="button" onclick="copyEmail()" id="copy-email-btn"
@@ -913,7 +948,7 @@
 
                         <div>
                             <p class="text-xs uppercase tracking-widest text-vosty-muted">Instagram</p>
-                            <a href="https://instagram.com/vostydesign_remodelacoes" target="_blank" rel="noopener" class="text-base font-medium text-vosty-dark hover:text-vosty-gold transition">
+                            <a href="https://instagram.com/vostydesign_remodelacoes" target="_blank" rel="noopener" class="text-base font-medium text-vosty-dark hover:text-vosty-gold transition break-all">
                                 @vostydesign_remodelacoes
                             </a>
                         </div>
@@ -925,7 +960,7 @@
                     </div>
                 </div>
 
-                <div class="lg:col-span-7 bg-white p-8 sm:p-10 border border-vosty-line shadow-xs rounded-sm">
+                <div class="lg:col-span-7 bg-white p-6 sm:p-10 border border-vosty-line shadow-xs rounded-sm min-w-0">
                     <h3 id="form-title" class="font-serif text-2xl font-semibold text-vosty-dark mb-6">Pedir Orçamento via WhatsApp</h3>
                     <form id="quote-form" class="space-y-5">
                         <div class="grid sm:grid-cols-2 gap-5">
@@ -973,7 +1008,7 @@
     <footer class="bg-vosty-dark text-white/75 py-12 border-t border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
             <div class="flex items-center gap-3.5">
-                <div class="w-8 h-8 border border-vosty-goldlight flex items-center justify-center rotate-45">
+                <div class="w-8 h-8 border border-vosty-goldlight flex items-center justify-center rotate-45 shrink-0">
                     <div class="w-4 h-4 border border-white/60"></div>
                 </div>
                 <div class="pl-0.5">
@@ -986,7 +1021,7 @@
                 © 2026 VOSTY DESIGN — Portugal e Europa • vostydesign@gmail.com
             </p>
 
-            <div class="flex flex-wrap items-center gap-5 text-xs">
+            <div class="flex flex-wrap justify-center items-center gap-5 text-xs">
                 <a href="#simulador" class="hover:text-vosty-goldlight transition">Simulador</a>
                 <a href="mailto:vostydesign@gmail.com" class="hover:text-vosty-goldlight transition">E-mail</a>
                 <a href="https://instagram.com/vostydesign_remodelacoes" target="_blank" rel="noopener" class="hover:text-vosty-goldlight transition">Instagram</a>
@@ -997,7 +1032,7 @@
 
     <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/351923189914?text=Ol%C3%A1%20VOSTY%20DESIGN!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"
-       class="fixed bottom-6 right-6 z-40 bg-vosty-dark hover:bg-vosty-goldlight hover:text-vosty-dark text-white border border-vosty-goldlight/60 shadow-2xl px-5 py-3.5 rounded-full flex items-center gap-2.5 text-xs font-semibold uppercase tracking-wider transition-all duration-300">
+       class="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-40 bg-vosty-dark hover:bg-vosty-goldlight hover:text-vosty-dark text-white border border-vosty-goldlight/60 shadow-2xl px-4 sm:px-5 py-3 sm:py-3.5 rounded-full flex items-center gap-2 text-xs font-semibold uppercase tracking-wider transition-all duration-300">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
         WhatsApp
     </a>
@@ -1276,12 +1311,7 @@
             }
         }
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) entry.target.classList.add('visible');
-            });
-        }, { threshold: 0.08 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
 
         document.querySelectorAll('[data-ba]').forEach(container => {
             const beforeWrapper = container.querySelector('.ba-before-wrapper');
