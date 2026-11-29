@@ -111,7 +111,6 @@
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
         }
-        /* Mantém todas as seções visíveis para evitar telas brancas no telemóvel */
         .reveal {
             opacity: 1;
             transform: none;
@@ -1073,8 +1072,6 @@
         const translations = {
             pt: {
                 langAttr: 'pt-PT',
-                title: 'VOSTY DESIGN | Marcenaria e Remodelação — Portugal e Europa',
-                desc: 'Marcenaria e remodelação, móveis sob medida, cozinhas, roupeiros, remodelação de casa de banho, apartamento e divisão, piso flutuante, tetos em pladur, pintura e cerâmica em Portugal e Europa.',
                 region: 'Portugal e Europa',
                 brand_sub: 'Marcenaria e remodelação',
                 nav_services: 'Especialidades', nav_simulator: 'Simulador', nav_ba: 'Antes & Depois', nav_portfolio: 'Portfólio', nav_videos: 'Vídeos', nav_contact: 'Contactos',
@@ -1111,8 +1108,6 @@
             },
             es: {
                 langAttr: 'es',
-                title: 'VOSTY DESIGN | Carpintería y Reforma — Portugal y Europa',
-                desc: 'Carpintería y reforma, muebles a medida, cocinas, armarios, reforma de baño, piso y habitaciones, tarima flotante, pladur, pintura y cerámica en Portugal y Europa.',
                 region: 'Portugal y Europa',
                 brand_sub: 'Carpintería y reforma',
                 nav_services: 'Servicios', nav_simulator: 'Simulador', nav_ba: 'Antes y Después', nav_portfolio: 'Portafolio', nav_videos: 'Vídeos', nav_contact: 'Contacto',
@@ -1149,8 +1144,6 @@
             },
             fr: {
                 langAttr: 'fr',
-                title: 'VOSTY DESIGN | Menuiserie et Rénovation — Portugal et Europe',
-                desc: 'Menuiserie et rénovation, meubles sur mesure, cuisines, dressings, rénovation de salle de bain, appartement et pièces, parquet flottant, placo, peinture et carrelage au Portugal et en Europe.',
                 region: 'Portugal et Europe',
                 brand_sub: 'Menuiserie et rénovation',
                 nav_services: 'Prestations', nav_simulator: 'Simulateur', nav_ba: 'Avant / Après', nav_portfolio: 'Portfolio', nav_videos: 'Vidéos', nav_contact: 'Contact',
@@ -1187,8 +1180,6 @@
             },
             en: {
                 langAttr: 'en',
-                title: 'VOSTY DESIGN | Joinery and Renovation — Portugal and Europe',
-                desc: 'Joinery and renovation, custom furniture, kitchens, wardrobes, bathroom, apartment and room renovation, floating floors, drywall ceilings, painting and tiling across Portugal and Europe.',
                 region: 'Portugal and Europe',
                 brand_sub: 'Joinery and renovation',
                 nav_services: 'Services', nav_simulator: 'Simulator', nav_ba: 'Before & After', nav_portfolio: 'Portfolio', nav_videos: 'Videos', nav_contact: 'Contact',
@@ -1225,15 +1216,13 @@
             },
             it: {
                 langAttr: 'it',
-                title: 'VOSTY DESIGN | Falegnameria e Ristrutturazione — Portogallo e Europa',
-                desc: 'Falegnameria e ristrutturazione, arredi su misura, cucine, armadi, ristrutturazione bagno, appartamento e stanze, pavimento flottante, cartongesso, tinteggiatura e piastrelle in Portogallo e Europa.',
                 region: 'Portogallo e Europa',
                 brand_sub: 'Falegnameria e ristrutturazione',
                 nav_services: 'Servizi', nav_simulator: 'Simulatore', nav_ba: 'Prima e Dopo', nav_portfolio: 'Portfolio', nav_videos: 'Video', nav_contact: 'Contatti',
                 cta_simulate: 'Simula Preventivo',
                 hero_badge: 'Portogallo e Europa',
                 hero_title: 'Il tuo spazio.<br><span class="text-vosty-gold italic font-medium">La nostra trasformazione.</span>',
-                hero_desc: 'Falegnameria e ristrutturazione, arredi su misura, cucine, armadi, ristrutturazione bagno, appartamento e stanze, pavimento flottante, cartongesso, tinteggiatura e ceramiche in Portogallo e Europa.',
+                hero_desc: 'Falegnameria e ristrutturazione, arredi su misura, cucine, armadi, ristrutturazione bagno, appartamento e stanze, pavimento flottante, cartongesso, tinteggiatura e piastrelle in Portogallo e Europa.',
                 hero_btn_sim: 'Apri Simulatore <span>↓</span>',
                 hero_btn_wa: 'WhatsApp Diretto',
                 hero_btn_work: 'Vedi Lavori',
@@ -1266,9 +1255,6 @@
         function setLanguage(lang) {
             const t = translations[lang] || translations.pt;
             document.documentElement.lang = t.langAttr;
-            document.title = t.title;
-            const metaDesc = document.getElementById('meta-desc');
-            if (metaDesc) metaDesc.setAttribute('content', t.desc);
 
             const map = {
                 'topbar-region': t.region,
@@ -1313,11 +1299,6 @@
             const urlLang = new URLSearchParams(window.location.search).get('lang');
             if (urlLang && translations[urlLang]) {
                 setLanguage(urlLang);
-                return;
-            }
-            const navLang = (navigator.language || 'pt').slice(0, 2).toLowerCase();
-            if (translations[navLang] && navLang !== 'pt') {
-                setLanguage(navLang);
             }
         })();
 
