@@ -175,6 +175,16 @@
     .portfolio-item img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
     .portfolio-item figcaption{position:absolute;inset:auto 0 0 0;padding:46px 14px 12px;color:#fff;font-size:.8rem;line-height:1.3;font-weight:500;background:linear-gradient(to top,rgba(20,16,12,.88),transparent);opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
     @media(hover:hover){.portfolio-item:hover img{transform:scale(1.045)}.portfolio-item:hover figcaption{opacity:1;transform:none}}
+    .thay-card{break-inside:avoid;margin-bottom:12px;position:relative;overflow:hidden;cursor:pointer;background:var(--dark2);border-radius:6px;color:#fff;display:block;box-shadow:0 18px 40px -24px rgba(0,0,0,.55)}
+    .thay-card .tm{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+    .thay-card .tm img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+    .thay-card .tm img:first-child{grid-column:1/-1;aspect-ratio:4/3}
+    .thay-card .tc{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px}
+    .thay-card .tc b{font-weight:600;font-size:.95rem;line-height:1.25}
+    .thay-card .tc small{display:block;font-weight:400;opacity:.75;font-size:.76rem;margin-top:3px}
+    .thay-card .tn{flex:none;font-size:.8rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--acc);color:#fff}
+    @media(hover:hover){.thay-card:hover .tm img{transform:scale(1.04)}.thay-card .tm{overflow:hidden}}
+    .thay-card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
     #more-btn{margin:26px auto 0;display:none}
     @media(max-width:560px){.fe{grid-template-columns:1fr}.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);scrollbar-width:none}.fbtn{white-space:nowrap}}
 
@@ -428,6 +438,10 @@
             </div>
         </div>
         <div id="portfolio-grid">
+            <article class="thay-card" id="thay-card" data-category="comercial" tabindex="0" role="button" aria-label="THAY Beauty Boutique — ver todas as fotografias">
+                <div class="tm"><img src="70.png" alt="THAY Beauty Boutique" loading="lazy"><img src="71.png" alt="" loading="lazy"><img src="72.png" alt="" loading="lazy"><img src="74.png" alt="" loading="lazy"></div>
+                <div class="tc"><span><b>THAY Beauty Boutique</b><small>Remodelação comercial chave na mão</small></span><span class="tn">10 ▸</span></div>
+            </article>
             <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="02.png" data-cap="Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida"><img src="02.png" alt="Cozinha remodelada com garrafeira" loading="lazy"><figcaption>Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="5.png" data-cap="Sala de Jantar com Divisória Ripada em Madeira e Sala de Estar"><img src="5.png" alt="Sala de jantar e divisória ripada" loading="lazy"><figcaption>Sala de Jantar com Divisória Ripada em Madeira e Sala de Estar</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="6.png" data-cap="Cozinha Antracite — Bancada Branca & Revestimento Hexagonal"><img src="6.png" alt="Cozinha moderna bancada branca" loading="lazy"><figcaption>Cozinha Antracite — Bancada Branca & Revestimento Hexagonal</figcaption></figure>
@@ -915,6 +929,7 @@ let limit = PAGE, current = 'all';
 function matches(cat, f) { return f === 'all' || cat === f || (filterGroups[f] && filterGroups[f].includes(cat)); }
 function renderPortfolio() {
     let shown = 0, total = 0;
+    const tc=document.getElementById('thay-card'); if(tc) tc.style.display=matches('comercial',current)?'block':'none';
     portfolioItems.forEach(item => {
         if (matches(item.dataset.category, current)) {
             total++;
@@ -976,6 +991,24 @@ document.addEventListener('keydown', e => {
     if (open && e.key === 'ArrowLeft') lbStep(-1);
 });
 portfolioItems.forEach(it => { it.addEventListener('click', () => openLightbox(it)); it.addEventListener('keydown', e => { if (e.key === 'Enter') openLightbox(it); }); });
+
+
+/* THAY card: caixa com as fotos do espaço, misturada na grelha */
+(function(){
+    const card=document.getElementById('thay-card'), grid=document.getElementById('portfolio-grid');
+    if(!card) return;
+    const kids=Array.from(grid.children).filter(c=>c!==card);
+    if(kids[2]) grid.insertBefore(card,kids[2]);
+    const nums=['70','71','72','73','74','75','76','77','78','79'];
+    const open=()=>{
+        lbList=nums.map(n=>Array.from(portfolioItems).find(i=>i.dataset.src===n+'.png')).filter(Boolean);
+        if(!lbList.length) return;
+        lbIdx=0; showLb(lbList[0].dataset.src,lbList[0].dataset.cap);
+        document.getElementById('lightbox').classList.add('active');
+    };
+    card.addEventListener('click',open);
+    card.addEventListener('keydown',e=>{if(e.key==='Enter')open();});
+})();
 
 function copyEmail() {
     const btn = document.getElementById('copy-email-btn'), t = translations[window.__lang || 'pt'];
