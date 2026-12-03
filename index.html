@@ -114,24 +114,6 @@
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
         }
-
-        /* Galeria de especialidades (painéis que se expandem) */
-        .acc { display:flex; gap:8px; height:400px; }
-        .acc-i { position:relative; display:block; min-width:0; flex:1 1 0; overflow:hidden; border:1px solid rgb(var(--c-dark)); background:#fff; cursor:pointer; transition:flex-grow .6s cubic-bezier(.2,.7,.2,1), flex-basis .6s cubic-bezier(.2,.7,.2,1); }
-        .acc-i.on { flex:0 0 64%; }
-        .acc-i img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .9s ease, filter .5s; }
-        .acc-i:not(.on) img { filter:grayscale(.85) contrast(.95) brightness(1.05); }
-        .acc-i:not(.on):hover img { filter:none; }
-        .acc-i .acc-n { position:absolute; top:10px; left:10px; z-index:2; font:600 11px/1 "Plus Jakarta Sans",sans-serif; letter-spacing:.14em; background:#fff; border:1px solid rgb(var(--c-dark)); padding:5px 6px; }
-        .acc-i .acc-t { position:absolute; z-index:2; left:10px; right:10px; bottom:10px; background:rgba(255,255,255,.95); border:1px solid rgb(var(--c-dark)); padding:12px 14px; opacity:0; transform:translateY(10px); transition:opacity .4s .15s, transform .4s .15s; pointer-events:none; }
-        .acc-i.on .acc-t { opacity:1; transform:none; }
-        .acc-i .acc-t h3 { font-size:.95rem; font-weight:600; line-height:1.3; }
-        @media (max-width:1023px) {
-            .acc { height:auto; overflow-x:auto; scroll-snap-type:x mandatory; gap:12px; padding-bottom:6px; -webkit-overflow-scrolling:touch; }
-            .acc-i, .acc-i.on { flex:0 0 82%; aspect-ratio:4/3; scroll-snap-align:center; }
-            .acc-i:not(.on) img { filter:none; }
-            .acc-i .acc-t { opacity:1; transform:none; }
-        }
         .reveal {
             opacity: 1;
             transform: none;
@@ -255,7 +237,7 @@
             --c-cta: 30 30 30; --c-ctadark: 0 0 0; --bp: 118 118 118; --bpa: .75; --grid: 118 118 118;
         }
         html[data-theme="c"] {
-            --c-dark: 17 17 17; --c-charcoal: 45 45 45; --c-gold: 138 95 43; --c-goldlight: 217 178 124; --c-goldsoft: 255 255 255;
+            --c-dark: 17 17 17; --c-charcoal: 45 45 45; --c-gold: 138 95 43; --c-goldlight: 217 178 124; --c-goldsoft: 241 230 212;
             --c-line: 214 206 194; --c-muted: 85 80 72; --c-cta: 143 97 42; --c-ctadark: 115 77 31; --bp: 17 17 17; --bpa: .5; --grid: 17 17 17;
         }
         html { background: #fff; }
@@ -412,14 +394,38 @@
                 <h2 id="serv-title" class="ttl text-3xl sm:text-4xl mt-5">Soluções completas em Portugal e Europa</h2>
                 <a href="#portfolio" class="inline-flex items-center gap-2 text-sm font-semibold mt-8 hover:text-vosty-gold"><span data-i18n="hero_btn_work">Ver Obras Reais</span> <span aria-hidden="true">→</span></a>
             </div>
-            <div class="lg:col-span-8 min-w-0"><div class="acc">
-<a href="#portfolio" onclick="setFilter('marcenaria')" class="acc-i on"><img src="02.png" alt="" loading="lazy"><span class="acc-n">01</span><div class="acc-t"><h3 id="s1-title">Carpintaria, Marcenaria &amp; Cozinhas</h3></div><p id="s1-desc" class="sr-only">Carpintaria, marcenaria e remodelação, móveis sob medida, roupeiros sob medida, portas, cozinhas sob medida e closets com iluminação LED.</p></a>
-<a href="#portfolio" onclick="setFilter('remodelacao')" class="acc-i"><img src="53.png" alt="" loading="lazy"><span class="acc-n">02</span><div class="acc-t"><h3 id="s2-title">Remodelação de Casa de Banho &amp; Cozinha</h3></div><p id="s2-desc" class="sr-only">Remodelação de casa de banho e remodelação de cozinha completas: canalizações, cerâmica, bases de duche e móveis suspensos.</p></a>
-<a href="#portfolio" onclick="setFilter('remodelacao')" class="acc-i"><img src="WhatsApp Image 2026-11-21 at 10.17.18 (2).jpeg" alt="" loading="lazy"><span class="acc-n">03</span><div class="acc-t"><h3 id="s3-title">Remodelação de Apartamento &amp; Divisões</h3></div><p id="s3-desc" class="sr-only">Remodelação de apartamento e remodelação de divisão com planeamento técnico e acabamento de excelência.</p></a>
-<a href="#portfolio" onclick="setFilter('remodelacao')" class="acc-i"><img src="WhatsApp Image 2026-11-21 at 10.17.17 (1).jpeg" alt="" loading="lazy"><span class="acc-n">04</span><div class="acc-t"><h3 id="s4-title">Piso Flutuante, Chão &amp; Cerâmica</h3></div><p id="s4-desc" class="sr-only">Piso flutuante, chão flutuante, pavimentos e revestimentos cerâmicos com nivelamento preciso.</p></a>
-<a href="#portfolio" onclick="setFilter('marcenaria')" class="acc-i"><img src="30.png" alt="" loading="lazy"><span class="acc-n">05</span><div class="acc-t"><h3 id="s5-title">Tetos em Pladur, Pintura &amp; Painéis</h3></div><p id="s5-desc" class="sr-only">Tetos em pladur, iluminação LED, pintura interior, painéis de TV ripados, garrafeiras e estantes sob medida.</p></a>
-<a href="#portfolio" onclick="setFilter('remodelacao')" class="acc-i"><img src="70.png" alt="" loading="lazy"><span class="acc-n">06</span><div class="acc-t"><h3 id="s6-title">Espaços Comerciais &amp; Europa</h3></div><p id="s6-desc" class="sr-only">Projetos residenciais e comerciais para Portugal e Europa, com simulação rápida e contacto direto.</p></a>
-</div></div>
+            <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-4">
+                    <a href="#portfolio" onclick="setFilter('marcenaria')" class="group block min-w-0">
+                        <div class="aspect-[4/3] overflow-hidden bg-vosty-goldsoft"><img src="02.png" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                        <div class="box px-3 py-4 text-center min-h-[5rem] flex items-center justify-center"><h3 id="s1-title" class="text-sm font-semibold leading-snug">Carpintaria, Marcenaria &amp; Cozinhas</h3></div>
+                        <p id="s1-desc" class="sr-only">Carpintaria, marcenaria e remodelação, móveis sob medida, roupeiros sob medida, portas, cozinhas sob medida e closets com iluminação LED.</p>
+                    </a>
+                    <a href="#portfolio" onclick="setFilter('remodelacao')" class="group block min-w-0">
+                        <div class="aspect-[4/3] overflow-hidden bg-vosty-goldsoft"><img src="53.png" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                        <div class="box px-3 py-4 text-center min-h-[5rem] flex items-center justify-center"><h3 id="s2-title" class="text-sm font-semibold leading-snug">Remodelação de Casa de Banho &amp; Cozinha</h3></div>
+                        <p id="s2-desc" class="sr-only">Remodelação de casa de banho e remodelação de cozinha completas: canalizações, cerâmica, bases de duche e móveis suspensos.</p>
+                    </a>
+                    <a href="#portfolio" onclick="setFilter('remodelacao')" class="group block min-w-0">
+                        <div class="aspect-[4/3] overflow-hidden bg-vosty-goldsoft"><img src="WhatsApp Image 2026-11-21 at 10.17.18 (2).jpeg" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                        <div class="box px-3 py-4 text-center min-h-[5rem] flex items-center justify-center"><h3 id="s3-title" class="text-sm font-semibold leading-snug">Remodelação de Apartamento &amp; Divisões</h3></div>
+                        <p id="s3-desc" class="sr-only">Remodelação de apartamento e remodelação de divisão com planeamento técnico e acabamento de excelência.</p>
+                    </a>
+                    <a href="#portfolio" onclick="setFilter('remodelacao')" class="group block min-w-0">
+                        <div class="aspect-[4/3] overflow-hidden bg-vosty-goldsoft"><img src="WhatsApp Image 2026-11-21 at 10.17.17 (1).jpeg" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                        <div class="box px-3 py-4 text-center min-h-[5rem] flex items-center justify-center"><h3 id="s4-title" class="text-sm font-semibold leading-snug">Piso Flutuante, Chão &amp; Cerâmica</h3></div>
+                        <p id="s4-desc" class="sr-only">Piso flutuante, chão flutuante, pavimentos e revestimentos cerâmicos com nivelamento preciso.</p>
+                    </a>
+                    <a href="#portfolio" onclick="setFilter('marcenaria')" class="group block min-w-0">
+                        <div class="aspect-[4/3] overflow-hidden bg-vosty-goldsoft"><img src="30.png" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                        <div class="box px-3 py-4 text-center min-h-[5rem] flex items-center justify-center"><h3 id="s5-title" class="text-sm font-semibold leading-snug">Tetos em Pladur, Pintura &amp; Painéis</h3></div>
+                        <p id="s5-desc" class="sr-only">Tetos em pladur, iluminação LED, pintura interior, painéis de TV ripados, garrafeiras e estantes sob medida.</p>
+                    </a>
+                    <a href="#portfolio" onclick="setFilter('remodelacao')" class="group block min-w-0">
+                        <div class="aspect-[4/3] overflow-hidden bg-vosty-goldsoft"><img src="70.png" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                        <div class="box px-3 py-4 text-center min-h-[5rem] flex items-center justify-center"><h3 id="s6-title" class="text-sm font-semibold leading-snug">Espaços Comerciais &amp; Europa</h3></div>
+                        <p id="s6-desc" class="sr-only">Projetos residenciais e comerciais para Portugal e Europa, com simulação rápida e contacto direto.</p>
+                    </a>
+            </div>
         </div>
     </section>
 
@@ -1668,21 +1674,6 @@
 
             window.open(`https://wa.me/351923189914?text=${msg}`, '_blank');
         });
-    </script>
-
-    <script>
-    (function () {
-        var box = document.querySelector('.acc'); if (!box) return;
-        var items = [].slice.call(box.querySelectorAll('.acc-i')), cur = 0, timer = null;
-        function go(i) { cur = i; items.forEach(function (el, k) { el.classList.toggle('on', k === i); }); }
-        function auto() { clearInterval(timer); timer = setInterval(function () { if (window.matchMedia('(min-width:1024px)').matches) go((cur + 1) % items.length); }, 4500); }
-        items.forEach(function (el, k) {
-            el.addEventListener('mouseenter', function () { go(k); auto(); });
-            el.addEventListener('focus', function () { go(k); auto(); });
-            el.addEventListener('click', function (e) { if (window.matchMedia('(min-width:1024px)').matches && !el.classList.contains('on')) { e.preventDefault(); go(k); auto(); } });
-        });
-        go(0); auto();
-    })();
     </script>
 </body>
 </html>
