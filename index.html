@@ -118,7 +118,8 @@
     }
 
     /* especialidades */
-    #especialidades .wrap{display:grid;grid-template-columns:minmax(0,3.4fr) minmax(0,8.6fr);gap:30px clamp(24px,4vw,70px);align-items:center;padding-block:clamp(50px,6vw,90px)}
+    #especialidades .wrap{display:grid;grid-template-columns:minmax(0,1fr);padding-block:clamp(56px,7vw,110px)}
+    #especialidades .wrap > div:first-child{max-width:520px}
     #especialidades h2{font-size:clamp(1.8rem,2.8vw,2.6rem)}
     #especialidades .lead{margin:16px 0 26px;font-size:.92rem}
     .tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
@@ -156,10 +157,12 @@
     @media(max-width:900px){.proj{grid-template-columns:1fr}.proj .pimg{height:clamp(240px,60vw,380px)}.proj .ptx{padding:34px var(--pad)}}
 
     #portfolio{padding:clamp(40px,5vw,70px) 0 clamp(60px,7vw,110px)}
-    .fe{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px clamp(24px,4vw,60px);align-items:end;margin-bottom:34px}
+    .fe{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px clamp(24px,4vw,60px);align-items:start;margin-bottom:34px}
+    .fe-r{min-width:0;display:flex;flex-direction:column;gap:22px}
     .fe figure{width:clamp(150px,15vw,210px);background:#d6cfc8;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(0,0,0,.5)}
     .fe figure img{width:100%;height:auto}
-    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+    .chips li{list-style:none}
     .fbtn{padding:9px 18px;border:1px solid var(--line);border-radius:999px;font-weight:500;font-size:.88rem;background:rgba(255,255,255,.6);transition:background .2s,color .2s,border-color .2s}
     .fbtn i{font-style:normal;font-size:.76em;margin-left:7px;opacity:.65}
     .fbtn:hover{border-color:var(--ink)}
@@ -382,9 +385,6 @@
             <h2 id="serv-title">Soluções completas em Portugal e Europa</h2>
             <a class="ln" href="#portfolio"><span data-i18n="hero_btn_work">Ver Obras Reais</span> <span aria-hidden="true">→</span></a>
         </div>
-        <div class="tiles">
-            <a class="tile" href="#portfolio" onclick="setFilter('marcenaria')"><span class="ph"><img src="02.png" alt="" loading="lazy"></span><h3 id="s1-title">Carpintaria, Marcenaria &amp; Cozinhas</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="53.png" alt="" loading="lazy"></span><h3 id="s2-title">Remodelação de Casa de Banho &amp; Cozinha</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="WhatsApp Image 2026-11-21 at 10.17.18 (2).jpeg" alt="" loading="lazy"></span><h3 id="s3-title">Remodelação de Apartamento &amp; Divisões</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="WhatsApp Image 2026-11-21 at 10.17.17 (1).jpeg" alt="" loading="lazy"></span><h3 id="s4-title">Piso Flutuante, Chão &amp; Cerâmica</h3></a><a class="tile" href="#portfolio" onclick="setFilter('marcenaria')"><span class="ph"><img src="30.png" alt="" loading="lazy"></span><h3 id="s5-title">Tetos em Pladur, Pintura &amp; Painéis</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="70.png" alt="" loading="lazy"></span><h3 id="s6-title">Espaços Comerciais &amp; Europa</h3></a>
-        </div>
         <div class="sr-only"><p id="s1-desc">Carpintaria, marcenaria e remodelação, móveis sob medida, roupeiros sob medida, portas, cozinhas sob medida e closets com iluminação LED.</p><p id="s2-desc">Remodelação de casa de banho e remodelação de cozinha completas: canalizações, cerâmica, bases de duche e móveis suspensos.</p><p id="s3-desc">Remodelação de apartamento e remodelação de divisão com planeamento técnico e acabamento de excelência.</p><p id="s4-desc">Piso flutuante, chão flutuante, pavimentos e revestimentos cerâmicos com nivelamento preciso.</p><p id="s5-desc">Tetos em pladur, iluminação LED, pintura interior, painéis de TV ripados, garrafeiras e estantes sob medida.</p><p id="s6-desc">Projetos residenciais e comerciais para Portugal e Europa, com simulação rápida e contacto direto.</p></div>
     </div>
 </section>
@@ -419,7 +419,12 @@
     <div class="wrap">
         <div class="fe">
             <figure><img src="61.png" alt="Cozinha remodelada azul-marinho e branca com puxadores dourados" loading="lazy"></figure>
-            <div class="chips"><li><button type="button" class="fbtn on" data-filter="all"><span data-i18n="f_all">Todas</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="marcenaria"><span data-i18n="f_marc">Marcenaria</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="remodelacao"><span data-i18n="f_remo">Remodelação</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="cozinhas"><span data-i18n="f_coz">Cozinhas &amp; Sala</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="paineis"><span data-i18n="f_pain">Painéis de TV &amp; Garrafeiras</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="roupeiros"><span data-i18n="f_rou">Roupeiros &amp; Remodelação</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="wc"><span data-i18n="f_wc">Casas de Banho</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="comercial"><span data-i18n="f_com">Comercial &amp; Escritórios</span><i>0</i></button></li></div>
+            <div class="fe-r">
+                <div class="tiles">
+                    <a class="tile" href="#portfolio" onclick="setFilter('marcenaria')"><span class="ph"><img src="02.png" alt="" loading="lazy"></span><h3 id="s1-title">Carpintaria, Marcenaria &amp; Cozinhas</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="53.png" alt="" loading="lazy"></span><h3 id="s2-title">Remodelação de Casa de Banho &amp; Cozinha</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="WhatsApp Image 2026-11-21 at 10.17.18 (2).jpeg" alt="" loading="lazy"></span><h3 id="s3-title">Remodelação de Apartamento &amp; Divisões</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="WhatsApp Image 2026-11-21 at 10.17.17 (1).jpeg" alt="" loading="lazy"></span><h3 id="s4-title">Piso Flutuante, Chão &amp; Cerâmica</h3></a><a class="tile" href="#portfolio" onclick="setFilter('marcenaria')"><span class="ph"><img src="30.png" alt="" loading="lazy"></span><h3 id="s5-title">Tetos em Pladur, Pintura &amp; Painéis</h3></a><a class="tile" href="#portfolio" onclick="setFilter('remodelacao')"><span class="ph"><img src="70.png" alt="" loading="lazy"></span><h3 id="s6-title">Espaços Comerciais &amp; Europa</h3></a>
+                </div>
+                <div class="chips"><li><button type="button" class="fbtn on" data-filter="all"><span data-i18n="f_all">Todas</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="marcenaria"><span data-i18n="f_marc">Marcenaria</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="remodelacao"><span data-i18n="f_remo">Remodelação</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="cozinhas"><span data-i18n="f_coz">Cozinhas &amp; Sala</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="paineis"><span data-i18n="f_pain">Painéis de TV &amp; Garrafeiras</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="roupeiros"><span data-i18n="f_rou">Roupeiros &amp; Remodelação</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="wc"><span data-i18n="f_wc">Casas de Banho</span><i>0</i></button></li><li><button type="button" class="fbtn" data-filter="comercial"><span data-i18n="f_com">Comercial &amp; Escritórios</span><i>0</i></button></li></div>
+            </div>
         </div>
         <div id="portfolio-grid">
             <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="02.png" data-cap="Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida"><img src="02.png" alt="Cozinha remodelada com garrafeira" loading="lazy"><figcaption>Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida</figcaption></figure>
