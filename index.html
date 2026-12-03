@@ -175,16 +175,8 @@
     .portfolio-item img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
     .portfolio-item figcaption{position:absolute;inset:auto 0 0 0;padding:46px 14px 12px;color:#fff;font-size:.8rem;line-height:1.3;font-weight:500;background:linear-gradient(to top,rgba(20,16,12,.88),transparent);opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
     @media(hover:hover){.portfolio-item:hover img{transform:scale(1.045)}.portfolio-item:hover figcaption{opacity:1;transform:none}}
-    .thay-card{break-inside:avoid;margin-bottom:12px;position:relative;overflow:hidden;cursor:pointer;background:var(--dark2);border-radius:6px;color:#fff;display:block;box-shadow:0 18px 40px -24px rgba(0,0,0,.55)}
-    .thay-card .tm{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-    .thay-card .tm img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-    .thay-card .tm img:first-child{grid-column:1/-1;aspect-ratio:4/3}
-    .thay-card .tc{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px}
-    .thay-card .tc b{font-weight:600;font-size:.95rem;line-height:1.25}
-    .thay-card .tc small{display:block;font-weight:400;opacity:.75;font-size:.76rem;margin-top:3px}
-    .thay-card .tn{flex:none;font-size:.8rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--acc);color:#fff}
-    @media(hover:hover){.thay-card:hover .tm img{transform:scale(1.04)}.thay-card .tm{overflow:hidden}}
-    .thay-card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+    .portfolio-item.thay::before{content:attr(data-badge);position:absolute;top:12px;left:12px;z-index:2;background:var(--acc);color:#fff;font-size:.74rem;font-weight:600;padding:6px 12px;border-radius:999px;letter-spacing:.01em;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}
+    .portfolio-item.thay{box-shadow:0 22px 44px -22px rgba(0,0,0,.6)}
     #more-btn{margin:26px auto 0;display:none}
     @media(max-width:560px){.fe{grid-template-columns:1fr}.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);scrollbar-width:none}.fbtn{white-space:nowrap}}
 
@@ -438,15 +430,14 @@
             </div>
         </div>
         <div id="portfolio-grid">
-            <article class="thay-card" id="thay-card" data-category="comercial" tabindex="0" role="button" aria-label="THAY Beauty Boutique — ver todas as fotografias">
-                <div class="tm"><img src="70.png" alt="THAY Beauty Boutique" loading="lazy"><img src="71.png" alt="" loading="lazy"><img src="72.png" alt="" loading="lazy"><img src="74.png" alt="" loading="lazy"></div>
-                <div class="tc"><span><b>THAY Beauty Boutique</b><small>Remodelação comercial chave na mão</small></span><span class="tn">10 ▸</span></div>
-            </article>
             <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="02.png" data-cap="Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida"><img src="02.png" alt="Cozinha remodelada com garrafeira" loading="lazy"><figcaption>Cozinha Antracite & Garrafeira Iluminada — Móveis Sob Medida</figcaption></figure>
+<figure class="portfolio-item thay" data-badge="THAY Beauty Boutique" tabindex="0" role="button" data-category="comercial" data-src="70.png" data-cap="THAY Beauty Boutique — Remodelação Comercial Chave na Mão"><img src="70.png" alt="Clínica de estética remodelada chave na mão" loading="lazy"><figcaption>THAY Beauty Boutique — Remodelação Comercial Chave na Mão</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="5.png" data-cap="Sala de Jantar com Divisória Ripada em Madeira e Sala de Estar"><img src="5.png" alt="Sala de jantar e divisória ripada" loading="lazy"><figcaption>Sala de Jantar com Divisória Ripada em Madeira e Sala de Estar</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="6.png" data-cap="Cozinha Antracite — Bancada Branca & Revestimento Hexagonal"><img src="6.png" alt="Cozinha moderna bancada branca" loading="lazy"><figcaption>Cozinha Antracite — Bancada Branca & Revestimento Hexagonal</figcaption></figure>
+<figure class="portfolio-item thay" data-badge="THAY Beauty Boutique" tabindex="0" role="button" data-category="comercial" data-src="71.png" data-cap="Perspetiva Geral do Estúdio de Estética com Cadeiras e Bancadas Sob Medida"><img src="71.png" alt="Estúdio de estética remodelado" loading="lazy"><figcaption>Perspetiva Geral do Estúdio de Estética com Cadeiras e Bancadas Sob Medida</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="7.png" data-cap="Cozinha Sob Medida com Iluminação Linear LED no Teto"><img src="7.png" alt="Cozinha sob medida iluminação LED" loading="lazy"><figcaption>Cozinha Sob Medida com Iluminação Linear LED no Teto</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="8.png" data-cap="Copa Integrada com Painel Ripado Escuro e Aparador Suspenso"><img src="8.png" alt="Copa com ripado escuro" loading="lazy"><figcaption>Copa Integrada com Painel Ripado Escuro e Aparador Suspenso</figcaption></figure>
+<figure class="portfolio-item thay" data-badge="THAY Beauty Boutique" tabindex="0" role="button" data-category="comercial" data-src="74.png" data-cap="Postos de Atendimento com Espelhos Iluminados e Marcenaria Branca/Madeira"><img src="74.png" alt="Postos de atendimento sob medida" loading="lazy"><figcaption>Postos de Atendimento com Espelhos Iluminados e Marcenaria Branca/Madeira</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="9.png" data-cap="Detalhe do Painel Ripado Antracite e Iluminação LED Escultural"><img src="9.png" alt="Detalhe painel ripado antracite" loading="lazy"><figcaption>Detalhe do Painel Ripado Antracite e Iluminação LED Escultural</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="10.png" data-cap="Vista Lateral da Zona de Refeições com Ripado e Espelhos Fumê"><img src="10.png" alt="Zona de refeições ripado" loading="lazy"><figcaption>Vista Lateral da Zona de Refeições com Ripado e Espelhos Fumê</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="cozinhas" data-src="11.png" data-cap="Coluna de Eletrodomésticos Encastrados & Despenseiro Sob Medida"><img src="11.png" alt="Coluna de eletrodomésticos sob medida" loading="lazy"><figcaption>Coluna de Eletrodomésticos Encastrados & Despenseiro Sob Medida</figcaption></figure>
@@ -505,11 +496,8 @@
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="44.png" data-cap="Perspetiva Angular da Receção com Espelho e Frisos Arquitetónicos"><img src="44.png" alt="Perspetiva receção corporativa" loading="lazy"><figcaption>Perspetiva Angular da Receção com Espelho e Frisos Arquitetónicos</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="45.png" data-cap="Vista Geral da Receção, Sancas Iluminadas e Zona de Espera"><img src="45.png" alt="Vista geral espaço corporativo" loading="lazy"><figcaption>Vista Geral da Receção, Sancas Iluminadas e Zona de Espera</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="46.png" data-cap="Sala de Espera Corporativa com Aparador Sob Medida e Porta Integrada"><img src="46.png" alt="Aparador sob medida escritório" loading="lazy"><figcaption>Sala de Espera Corporativa com Aparador Sob Medida e Porta Integrada</figcaption></figure>
-<figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="70.png" data-cap="THAY Beauty Boutique — Remodelação Comercial Chave na Mão"><img src="70.png" alt="Clínica de estética remodelada chave na mão" loading="lazy"><figcaption>THAY Beauty Boutique — Remodelação Comercial Chave na Mão</figcaption></figure>
-<figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="71.png" data-cap="Perspetiva Geral do Estúdio de Estética com Cadeiras e Bancadas Sob Medida"><img src="71.png" alt="Estúdio de estética remodelado" loading="lazy"><figcaption>Perspetiva Geral do Estúdio de Estética com Cadeiras e Bancadas Sob Medida</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="72.png" data-cap="Bancada Linear de Atendimento Sob Medida e Arcos Retroiluminados"><img src="72.png" alt="Bancada comercial sob medida" loading="lazy"><figcaption>Bancada Linear de Atendimento Sob Medida e Arcos Retroiluminados</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="73.png" data-cap="Nichos em Arco Retroiluminados e Balcão de Apoio Sob Medida"><img src="73.png" alt="Nichos retroiluminados clínica" loading="lazy"><figcaption>Nichos em Arco Retroiluminados e Balcão de Apoio Sob Medida</figcaption></figure>
-<figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="74.png" data-cap="Postos de Atendimento com Espelhos Iluminados e Marcenaria Branca/Madeira"><img src="74.png" alt="Postos de atendimento sob medida" loading="lazy"><figcaption>Postos de Atendimento com Espelhos Iluminados e Marcenaria Branca/Madeira</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="75.png" data-cap="Zona Lounge & Coffee Bar com Ripado de Madeira e Garrafeira Integrada"><img src="75.png" alt="Zona lounge e coffee bar comercial" loading="lazy"><figcaption>Zona Lounge & Coffee Bar com Ripado de Madeira e Garrafeira Integrada</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="76.png" data-cap="Detalhe do Balcão de Serviço e Divisória Ripada em Madeira"><img src="76.png" alt="Detalhe divisória ripada" loading="lazy"><figcaption>Detalhe do Balcão de Serviço e Divisória Ripada em Madeira</figcaption></figure>
 <figure class="portfolio-item" tabindex="0" role="button" data-category="comercial" data-src="77.png" data-cap="Parede de Certificados e Postos de Atendimento ao Fundo"><img src="77.png" alt="Detalhe decoração clínica estética" loading="lazy"><figcaption>Parede de Certificados e Postos de Atendimento ao Fundo</figcaption></figure>
@@ -929,7 +917,6 @@ let limit = PAGE, current = 'all';
 function matches(cat, f) { return f === 'all' || cat === f || (filterGroups[f] && filterGroups[f].includes(cat)); }
 function renderPortfolio() {
     let shown = 0, total = 0;
-    const tc=document.getElementById('thay-card'); if(tc) tc.style.display=matches('comercial',current)?'block':'none';
     portfolioItems.forEach(item => {
         if (matches(item.dataset.category, current)) {
             total++;
@@ -993,22 +980,6 @@ document.addEventListener('keydown', e => {
 portfolioItems.forEach(it => { it.addEventListener('click', () => openLightbox(it)); it.addEventListener('keydown', e => { if (e.key === 'Enter') openLightbox(it); }); });
 
 
-/* THAY card: caixa com as fotos do espaço, misturada na grelha */
-(function(){
-    const card=document.getElementById('thay-card'), grid=document.getElementById('portfolio-grid');
-    if(!card) return;
-    const kids=Array.from(grid.children).filter(c=>c!==card);
-    if(kids[2]) grid.insertBefore(card,kids[2]);
-    const nums=['70','71','72','73','74','75','76','77','78','79'];
-    const open=()=>{
-        lbList=nums.map(n=>Array.from(portfolioItems).find(i=>i.dataset.src===n+'.png')).filter(Boolean);
-        if(!lbList.length) return;
-        lbIdx=0; showLb(lbList[0].dataset.src,lbList[0].dataset.cap);
-        document.getElementById('lightbox').classList.add('active');
-    };
-    card.addEventListener('click',open);
-    card.addEventListener('keydown',e=>{if(e.key==='Enter')open();});
-})();
 
 function copyEmail() {
     const btn = document.getElementById('copy-email-btn'), t = translations[window.__lang || 'pt'];
