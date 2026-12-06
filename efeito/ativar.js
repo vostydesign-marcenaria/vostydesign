@@ -5,7 +5,7 @@
   var cs = document.currentScript;
   var ROOT = cs ? cs.src.replace(/[^\/]*$/, '') : 'efeito/';
   var BASE = ROOT.replace(/efeito\/$/, '') + 'efeito-';
-  var S = 11, O = 1.6, STEP = S - O;
+  var S = 18, O = 2.4, STEP = S - O;   /* cada cena dura 18 s (antes 11 s) e a passagem entre cenas é mais lenta */
   var W0 = 1080, H0 = 1935, CROP = 4, OH0 = 1920;
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var params = new URLSearchParams(location.search);
@@ -36,7 +36,7 @@
 
   /* ---------- 2) onde entra ---------- */
   var SLOTS = [
-    { host: '#especialidades', scenes: ['cozinha2', 'cozinha2'], fx: .5, fy: .47, fit: { h: 960, cy: 980 } },   /* mesmo quadro, imagem inteira lá dentro */
+    { host: '#especialidades', scenes: ['cozinha2', 'cozinha2'], fx: .5, fy: .47, fit: { h: 1500, cy: 990 } },   /* mesmo quadro, imagem inteira lá dentro: desenhos de cima, cozinha e planta de baixo */
     { host: '#portfolio-grid > .ef-card', scenes: ['banho', 'cozinha', 'escritorio'], fx: .5, fy: .55 },
     { host: '#videos .vart',   scenes: ['sala', 'oficina'],               fx: .5, fy: .5 }
   ];
