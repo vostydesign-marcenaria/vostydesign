@@ -5,7 +5,7 @@
   var cs = document.currentScript;
   var ROOT = cs ? cs.src.replace(/[^\/]*$/, '') : 'efeito/';
   var BASE = ROOT.replace(/efeito\/$/, '') + 'efeito-';
-  var S = 7.4, O = 1.4, STEP = S - O;
+  var S = 11, O = 1.6, STEP = S - O;
   var W0 = 1080, H0 = 1935, CROP = 4, OH0 = 1920;
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var params = new URLSearchParams(location.search);
@@ -19,12 +19,12 @@
     '.ef canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}' +
     '.ef-on > svg.bp,.ef-on > .vp{opacity:0!important;transition:opacity 1s}' +
     /* moldura suave: as bordas desvanecem para o fundo */
-    '.ef.quadro{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);mask-composite:intersect}' +
+    '.ef.quadro{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}' +
     /* faixa "Soluções completas": janela mais pequena à direita, mostra o ambiente inteiro e fica nítida */
-    '#especialidades > .ef{top:8%;height:84%;width:auto;aspect-ratio:4/5;max-width:42vw;left:auto;right:max(calc(var(--pad) + 2vw),calc((100vw - var(--maxw)) / 2 + var(--pad) + 4vw))}' +
+    '#especialidades > .ef{top:2%;height:96%;width:auto;aspect-ratio:1/1;max-width:50vw;left:auto;right:max(var(--pad),calc((100vw - var(--maxw)) / 2 + var(--pad)))}' +
     '@media(max-width:900px){#especialidades > .ef{top:0;left:0;right:0;bottom:0;height:auto;width:auto;max-width:none;aspect-ratio:auto;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));-webkit-mask-composite:source-over;mask-composite:add}}' +
     /* coluna ao lado dos 3 vídeos: janela mais pequena e centrada, em vez de ocupar a coluna toda */
-    '#videos .vart > .ef{top:9%;height:82%;width:auto;aspect-ratio:4/5;max-width:92%;left:50%;transform:translateX(-50%)}';
+    '#videos .vart > .ef{top:3%;height:94%;width:auto;aspect-ratio:5/6;max-width:100%;left:50%;transform:translateX(-50%)}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   /* ---------- 2) onde entra ---------- */
