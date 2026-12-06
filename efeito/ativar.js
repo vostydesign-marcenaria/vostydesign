@@ -36,7 +36,7 @@
 
   /* ---------- 2) onde entra ---------- */
   var SLOTS = [
-    { host: '#especialidades', scenes: ['cozinha2', 'cozinha2'], fx: .5, fy: .47 },
+    { host: '#especialidades', scenes: ['cozinha2', 'cozinha2'], fx: .5, fy: .47, fit: { h: 960, cy: 980 } },   /* mesmo quadro, imagem inteira lá dentro */
     { host: '#portfolio-grid > .ef-card', scenes: ['banho', 'cozinha', 'escritorio'], fx: .5, fy: .55 },
     { host: '#videos .vart',   scenes: ['sala', 'oficina'],               fx: .5, fy: .5 }
   ];
@@ -269,16 +269,16 @@
         c.b = Math.max(c.b, r.bottom - g.top);
       });
       cols.sort(function (a, b) { return a.x - b.x; });
-      var left = 0, width = g.width, top = 0;
+      var left = 0, width = g.width, top = 0, height;
       if (cols.length >= 3) {
-        var ts = [], minT = Infinity, best = null;
-        for (var k = 0; k < cols.length - 1; k++) { ts[k] = Math.max(cols[k].b, cols[k + 1].b); minT = Math.min(minT, ts[k]); }
-        for (var k = cols.length - 2; k >= 0; k--) if (ts[k] <= minT + 160) { best = { k: k, t: ts[k] }; break; }   /* de preferência à direita */
-        left = cols[best.k].x; width = cols[best.k + 1].x + cols[best.k + 1].w - left; top = best.t + gap;
+        /* encostado à direita: logo abaixo da última foto da coluna da direita, alinhado com a margem direita das fotos */
+        var last = cols[cols.length - 1];
+        left = last.x; width = last.w; top = last.b + gap;
+        height = Math.round(width * 1.3);
       } else {
         cols.forEach(function (c) { top = Math.max(top, c.b + gap); });
+        height = Math.round(width * .8);
       }
-      var height = Math.round(width * (cols.length >= 3 ? .9 : .8));
       card.style.left = left + 'px'; card.style.top = top + 'px'; card.style.width = width + 'px'; card.style.height = height + 'px';
       grid.style.paddingBottom = '0px';
       var need = top + height + gap - grid.getBoundingClientRect().height;
