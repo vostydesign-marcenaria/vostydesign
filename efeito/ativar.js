@@ -36,7 +36,7 @@
 
   /* ---------- 2) onde entra ---------- */
   var SLOTS = [
-    { host: '#especialidades', scenes: ['cozplan', 'cozplan'], fx: .5, fy: .5, fit: { h: 1390, cy: 1122 } },   /* cozinha com plantas, inteira e grande */
+    { host: '#especialidades', scenes: ['cozplan', 'banho', 'cozinha', 'escritorio'], fx: .5, fy: .5, fit: { h: 1390, cy: 1122 }, S: 10.8, O: 1.8, speed: 1.8 },   /* cozinha com plantas + as 3 do portfólio, ~5 s cada */
     { host: '#portfolio-grid > .ef-card', scenes: ['banho', 'cozinha', 'escritorio'], fx: .5, fy: .55 },
     { host: '#videos .vart',   scenes: ['sala', 'oficina', 'cafe', 'palacio'], fx: .5, fy: .5, S: 10.8, O: 1.8, speed: 1.8 }   /* 4 cenas, ~5 s cada */
   ];
