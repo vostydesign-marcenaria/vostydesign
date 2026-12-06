@@ -18,11 +18,13 @@
     '.ef.pronto{opacity:1}' +
     '.ef canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}' +
     '.ef-on > svg.bp,.ef-on > .vp{opacity:0!important;transition:opacity 1s}' +
-    /* faixa "Soluções completas": fundo largo, esbatido à esquerda para o texto ler bem */
-    '#especialidades > .ef{inset:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 26%,#000 62%);mask-image:linear-gradient(90deg,transparent 0,transparent 26%,#000 62%)}' +
-    '@media(max-width:900px){#especialidades > .ef{-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42))}}' +
-    /* coluna ao lado dos 3 vídeos: ocupa o mesmo espaço do desenho que lá existe */
-    '#videos .vart > .ef{top:0;height:100%;left:calc(-1 * (var(--pad) + max(0px,(100vw - var(--maxw)) / 2)));width:calc(100% + var(--pad) + max(0px,(100vw - var(--maxw)) / 2));-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent)}';
+    /* moldura suave: as bordas desvanecem para o fundo */
+    '.ef.quadro{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);mask-composite:intersect}' +
+    /* faixa "Soluções completas": janela mais pequena à direita, mostra o ambiente inteiro e fica nítida */
+    '#especialidades > .ef{top:8%;height:84%;width:auto;aspect-ratio:4/5;max-width:42vw;left:auto;right:max(calc(var(--pad) + 2vw),calc((100vw - var(--maxw)) / 2 + var(--pad) + 4vw))}' +
+    '@media(max-width:900px){#especialidades > .ef{top:0;left:0;right:0;bottom:0;height:auto;width:auto;max-width:none;aspect-ratio:auto;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));-webkit-mask-composite:source-over;mask-composite:add}}' +
+    /* coluna ao lado dos 3 vídeos: janela mais pequena e centrada, em vez de ocupar a coluna toda */
+    '#videos .vart > .ef{top:9%;height:82%;width:auto;aspect-ratio:4/5;max-width:92%;left:50%;transform:translateX(-50%)}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   /* ---------- 2) onde entra ---------- */
@@ -240,7 +242,7 @@
     SLOTS.forEach(function (cfg) {
       var host = document.querySelector(cfg.host);
       if (!host) return;
-      var stage = document.createElement('div'); stage.className = 'ef'; stage.setAttribute('aria-hidden', 'true');
+      var stage = document.createElement('div'); stage.className = 'ef quadro'; stage.setAttribute('aria-hidden', 'true');
       var gl = document.createElement('canvas'), tx = document.createElement('canvas');
       stage.appendChild(gl); stage.appendChild(tx); host.insertBefore(stage, host.firstChild);
       var fx = null;
