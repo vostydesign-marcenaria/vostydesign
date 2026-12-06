@@ -21,15 +21,20 @@
     /* moldura suave: as bordas desvanecem para o fundo */
     '.ef.quadro{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}' +
     /* faixa "Soluções completas": janela mais pequena à direita, mostra o ambiente inteiro e fica nítida */
-    '#especialidades > .ef{top:2%;height:96%;width:auto;aspect-ratio:1/1;max-width:50vw;left:auto;right:max(var(--pad),calc((100vw - var(--maxw)) / 2 + var(--pad)))}' +
-    '@media(max-width:900px){#especialidades > .ef{top:0;left:0;right:0;bottom:0;height:auto;width:auto;max-width:none;aspect-ratio:auto;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));-webkit-mask-composite:source-over;mask-composite:add}}' +
+    '@media(min-width:901px){#especialidades{min-height:660px}}' +
+    '#especialidades > .ef.quadro{top:0;height:100%;width:auto;aspect-ratio:1/1;max-width:56vw;left:auto;right:max(var(--pad),calc((100vw - var(--maxw)) / 2 + var(--pad)));-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent)}' +
+    '@media(max-width:900px){#especialidades > .ef.quadro{top:0;left:0;right:0;bottom:0;height:auto;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));mask-image:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.42));-webkit-mask-composite:source-over;mask-composite:add}}' +
+    /* cartão no fim do portfólio, ao lado das fotos das obras */
+    '.ef-card{break-inside:avoid;margin:0 0 12px;position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#F4F0EC;box-shadow:0 22px 44px -22px rgba(0,0,0,.35)}' +
+    '.ef-card > .ef.quadro{inset:0;-webkit-mask-image:none;mask-image:none}' +
     /* coluna ao lado dos 3 vídeos: janela mais pequena e centrada, em vez de ocupar a coluna toda */
     '#videos .vart > .ef{top:3%;height:94%;width:auto;aspect-ratio:5/6;max-width:100%;left:50%;transform:translateX(-50%)}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   /* ---------- 2) onde entra ---------- */
   var SLOTS = [
-    { host: '#especialidades', scenes: ['banho', 'cozinha', 'escritorio'], fx: .5, fy: .55 },
+    { host: '#especialidades', scenes: ['cozinha2', 'cozinha2'], fx: .5, fy: .5, fit: { h: 1080, cy: 815 } },
+    { host: '#portfolio-grid > .ef-card', scenes: ['banho', 'cozinha', 'escritorio'], fx: .5, fy: .55 },
     { host: '#videos .vart',   scenes: ['sala', 'oficina'],               fx: .5, fy: .5 }
   ];
 
@@ -41,7 +46,7 @@
 
   var VS = '#version 300 es\nin vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
   var FS = '#version 300 es\nprecision highp float;precision highp int;\n' +
-    'uniform vec2 uCanvas,uC;uniform float uK;uniform float uTA,uTB,uMix,uTwo,uFade,uDirA,uDirB;\n' +
+    'uniform vec2 uCanvas,uC;uniform float uK;uniform float uTA,uTB,uMix,uTwo,uFade,uDirA,uDirB,uEdge;\n' +
     'uniform sampler2D phA,idA,alA,tmA,phB,idB,alB,tmB,uNoise;\n' +
     'out vec4 o;\n' +
     'const vec3 NAVY=vec3(22.,35.,59.)/255.;const vec3 PAPER=vec3(244.,240.,236.)/255.;\n' +
@@ -72,7 +77,9 @@
     '      if(vis){float val=pul?min(1.,a*1.5):a*.88;la=max(la,val);}\n' +
     '    }\n' +
     '  }\n' +
-    '  return mix(v,NAVY,clamp(la,0.,1.));\n' +
+    '  vec3 res=mix(v,NAVY,clamp(la,0.,1.));\n' +
+    '  if(uEdge>.5){float e=ss(uv.x,0.,.05)*ss(1.-uv.x,0.,.05)*ss(uv.y,0.,.03)*ss(1.-uv.y,0.,.03);res=mix(PAPER,res,e);}\n' +
+    '  return res;\n' +
     '}\n' +
     'void main(){\n' +
     '  vec2 px=uC+(vec2(gl_FragCoord.x,uCanvas.y-gl_FragCoord.y)-uCanvas*.5)/uK;\n' +
@@ -100,7 +107,7 @@
   var buf = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, buf);
   g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW);
   var loc = g.getAttribLocation(prog, 'p'); g.enableVertexAttribArray(loc); g.vertexAttribPointer(loc, 2, g.FLOAT, false, 0, 0);
-  var U = {}; ['uCanvas', 'uC', 'uK', 'uTA', 'uTB', 'uMix', 'uTwo', 'uFade', 'uDirA', 'uDirB'].forEach(function (n) { U[n] = g.getUniformLocation(prog, n); });
+  var U = {}; ['uCanvas', 'uC', 'uK', 'uTA', 'uTB', 'uMix', 'uTwo', 'uFade', 'uDirA', 'uDirB', 'uEdge'].forEach(function (n) { U[n] = g.getUniformLocation(prog, n); });
   var units = { phA: 0, idA: 1, alA: 2, tmA: 3, phB: 4, idB: 5, alB: 6, tmB: 7, uNoise: 8 };
   Object.keys(units).forEach(function (n) { g.uniform1i(g.getUniformLocation(prog, n), units[n]); });
 
@@ -156,10 +163,14 @@
     var k0 = Math.max(r.width / W0, r.height / OH0) * dpr, f = k0 > 1.1 ? 1.1 / k0 : 1;
     var w = Math.round(r.width * dpr * f), h = Math.round(r.height * dpr * f);
     if (w !== cw || h !== ch) { cw = w; ch = h; gl.width = txt.width = cw; gl.height = txt.height = ch; g.viewport(0, 0, cw, ch); }
-    K = Math.max(cw / W0, ch / OH0);
-    var hw = cw / 2 / K, hh = ch / 2 / K;
-    CX = Math.min(W0 - hw, Math.max(hw, cfg.fx * W0));
-    CY = Math.min(H0 - hh, Math.max(hh, cfg.fy * H0)) + CROP * 0;
+    if (cfg.fit) {                                   /* imagem inteira dentro do quadro */
+      K = Math.min(cw / W0, ch / cfg.fit.h); CX = W0 / 2; CY = cfg.fit.cy;
+    } else {
+      K = Math.max(cw / W0, ch / OH0);
+      var hw = cw / 2 / K, hh = ch / 2 / K;
+      CX = Math.min(W0 - hw, Math.max(hw, cfg.fx * W0));
+      CY = Math.min(H0 - hh, Math.max(hh, cfg.fy * H0)) + CROP * 0;
+    }
     return true;
   }
 
@@ -203,7 +214,7 @@
     var A = act[0], B = act.length > 1 ? act[1] : null;
     if (B && B.t > A.t) { var tmp = A; A = B; B = tmp; }
     var fade = Math.min(1, T / .8);
-    g.uniform2f(U.uCanvas, cw, ch); g.uniform2f(U.uC, CX, CY + CROP); g.uniform1f(U.uK, K);
+    g.uniform2f(U.uCanvas, cw, ch); g.uniform2f(U.uC, CX, CY + CROP); g.uniform1f(U.uK, K); g.uniform1f(U.uEdge, cfg.fit ? 1 : 0);
     function bind(sc, off) {
       g.activeTexture(g.TEXTURE0 + off); g.bindTexture(g.TEXTURE_2D, sc.ph);
       g.activeTexture(g.TEXTURE0 + off + 1); g.bindTexture(g.TEXTURE_2D, sc.id);
@@ -226,12 +237,13 @@
     g.uniform1f(U.uFade, fade);
     g.drawArrays(g.TRIANGLE_STRIP, 0, 4);
     stage.setAttribute('data-quadro', '1');
+    if (!stage.classList.contains('pronto')) { stage.classList.add('pronto'); stage.parentNode.classList.add('ef-on'); }
     if (freezeAt === null && !reduced) { running = true; requestAnimationFrame(frame); }
   }
   function kick() { if (!running && ready && visible) { running = true; requestAnimationFrame(frame); } }
 
   Promise.all(cfg.scenes.map(loadScene)).then(function (all) {
-    scenes = all; ready = true; stage.classList.add('pronto'); stage.parentNode.classList.add('ef-on'); kick();
+    scenes = all; ready = true; kick();
   }).catch(function (e) { console.error(e); stage.parentNode.removeChild(stage); });
 
   return { setVisible: function (v) { visible = v; if (v) { t0 = t0; kick(); } }, kick: kick };
@@ -239,6 +251,8 @@
 
   /* ---------- 4) arranque: só carrega quando a zona está perto do ecrã ---------- */
   function start() {
+    var grid = document.getElementById('portfolio-grid');
+    if (grid && !grid.querySelector('.ef-card')) { var card = document.createElement('div'); card.className = 'ef-card'; card.setAttribute('aria-hidden', 'true'); grid.appendChild(card); }
     SLOTS.forEach(function (cfg) {
       var host = document.querySelector(cfg.host);
       if (!host) return;
