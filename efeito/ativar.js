@@ -1,10 +1,10 @@
 /* VOSTY DESIGN - efeito "projeto a nascer" (linhas de desenho técnico sobre fotos de interiores).
-   Autónomo: acrescenta-se à página sem alterar o resto do site. Usa WebGL2 e as imagens da pasta a/.
+   Autónomo: acrescenta-se à página sem alterar o resto do site. Usa WebGL2 e as imagens efeito-*.jpg/png na raiz do site.
    Se algo falhar, o desenho de linhas original do site continua visível. */
 (function () {
   var cs = document.currentScript;
   var ROOT = cs ? cs.src.replace(/[^\/]*$/, '') : 'efeito/';
-  var BASE = ROOT + 'a/';
+  var BASE = ROOT.replace(/efeito\/$/, '') + 'efeito-';
   var S = 7.4, O = 1.4, STEP = S - O;
   var W0 = 1080, H0 = 1935, CROP = 4, OH0 = 1920;
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
