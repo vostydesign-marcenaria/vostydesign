@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Pré-visualização VOSTY DESIGN</title></head>
+<body style="font-family:system-ui,sans-serif;padding:24px;color:#16233B">A carregar a pré-visualização…
+<script>
+fetch('index.html',{cache:'no-store'}).then(function(r){return r.text()}).then(function(h){
+  h=h.replace(/<meta name="robots"[^>]*>/i,'<meta name="robots" content="noindex, nofollow">');
+  var tag='<div style="position:fixed;left:12px;bottom:12px;z-index:99999;background:#16233B;color:#fff;font:600 12px system-ui,sans-serif;padding:8px 12px;border-radius:999px;opacity:.9;pointer-events:none">PRÉ-VISUALIZAÇÃO · só para nós</div><script src="efeito/ativar.js"><\/script>';
+  h=h.replace('</body>',tag+'</body>');
+  document.open();document.write(h);document.close();
+}).catch(function(){document.body.textContent='Não foi possível carregar a pré-visualização.'});
+</script></body></html>
