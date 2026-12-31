@@ -50,3 +50,6 @@ footer{background:linear-gradient(135deg,#0F2C38,#0A222C);border-top:3px solid #
 footer a{color:#E8EEF0}footer a:hover{color:#E0A765}
 .rel a:hover{background:#0F2C38;border-color:#0F2C38}
 details summary{color:#0F2C38}
+
+/* dados legais em todas as paginas */
+footer .wrap::after{content:"Jonathas Andrade (empresário em nome individual), VOSTY DESIGN · NIF 310 413 770 · Avenida Pedro Álvares Cabral, n.º 43, 2700-647 Amadora";flex-basis:100%;font-size:.78rem;line-height:1.6;color:#C9D6DA;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;margin-top:2px}
